@@ -235,7 +235,7 @@
 <div class="header">
   <h1>SHARPER MARGINS</h1>
   <div class="meta">
-    <span id="gen-time" data-iso="2026-12-04T10:31:18.087041+00:00">Generated: 2026-12-04 10:31 UTC</span>
+    <span id="gen-time" data-iso="2026-12-05T02:46:19.265433+00:00">Generated: 2026-12-05 02:46 UTC</span>
     &nbsp;
     <button class="filter-btn" onclick="exportCSV()" style="font-size:11px;padding:3px 10px">Export CSV</button>
   </div>
@@ -244,19 +244,19 @@
 <div class="stats-bar">
   <div class="stat-item">
     <span class="stat-label">Active Signals:</span>
-    <span class="stat-value">79</span>
+    <span class="stat-value">80</span>
   </div>
   <div class="stat-item">
     <span class="stat-label">🟢 20%+:</span>
-    <span class="stat-value edge-green">22</span>
+    <span class="stat-value edge-green">21</span>
   </div>
   <div class="stat-item">
     <span class="stat-label">🟠 15–19%:</span>
-    <span class="stat-value edge-orange">19</span>
+    <span class="stat-value edge-orange">18</span>
   </div>
   <div class="stat-item">
     <span class="stat-label">🟡 10–14%:</span>
-    <span class="stat-value edge-yellow">38</span>
+    <span class="stat-value edge-yellow">41</span>
   </div>
 </div>
 
@@ -283,7 +283,35 @@
 
   
 
-  <table class="signals-table" id="main-table"><thead><tr><th>Sport</th><th>Game</th><th>Book</th><th onclick="sortTable('main-table',3)" class="sortable">Edge &#9660;</th><th>Our %</th><th>Implied %</th><th>Recommendation</th></tr></thead><tbody id="main-tbody"></tbody></table>
+  <table class="signals-table" id="main-table"><thead><tr><th>Sport</th><th>Game</th><th>Book</th><th onclick="sortTable('main-table',3)" class="sortable">Edge &#9660;</th><th>Our %</th><th>Implied %</th><th>Recommendation</th></tr></thead><tbody id="main-tbody">
+    <tr class="signal-row edge-yellow" data-sport="NBA" data-book="FanDuel" data-edge="0.1284" data-sigid="efc7c7c4a8de1f77ebb8ecd5d7282038_FanDuel" onclick="toggleRow('efc7c7c4a8de1f77ebb8ecd5d7282038_FanDuel')">
+      <td><span class="sport-badge">NBA</span></td>
+      <td class="game-cell">San Antonio Spurs @ Dallas Mavericks<div class="game-time">Dec 05 02:47 AM UTC</div></td>
+      <td>FanDuel</td>
+      <td data-sortval="0.1284"><strong class="edge-yellow">🟡 12.8%</strong></td>
+      <td>38.5%</td>
+      <td>25.7%</td>
+      <td><strong>Dallas Mavericks ML</strong></td>
+    </tr>
+    <tr id="detail-efc7c7c4a8de1f77ebb8ecd5d7282038_FanDuel" class="detail-row" style="display:none">
+      <td colspan="7">
+        <div class="detail-panel">
+          <div class="detail-grid">
+            <div class="detail-section">
+              <h4>Analysis</h4>
+              <p>Win rate edge: away favored (53.75% vs 66.25%); Home court advantage applied; Recent form favors away; Injury drag: -0.030; Net rating advantage: away</p>
+              
+            </div>
+            <div class="detail-section">
+              <h4>Odds</h4>
+              <p>Home: <code>+275</code> | Away: <code>-340</code></p>
+              <span class="kalshi-none">&mdash; No Kalshi match</span>
+            </div>
+          </div>
+          <div class="factor-grid"><span class="factor-item">win_rate_diff: -0.050</span><span class="factor-item">home_court: +0.030</span><span class="factor-item">rest: +0.000</span><span class="factor-item">recent_form: -0.030</span><span class="factor-item">injuries: -0.030</span><span class="factor-item">net_rating: -0.035</span><span class="factor-item">h2h: +0.000</span></div>
+        </div>
+      </td>
+    </tr></tbody></table>
 
   
         <div class="section-header low-conf-header">
@@ -325,13 +353,13 @@
         </div>
       </td>
     </tr>
-    <tr class="signal-row edge-green" data-sport="CFB" data-book="FanDuel" data-edge="0.2844" data-sigid="b068208fbe9e48086225135cd7490938_FanDuel" onclick="toggleRow('b068208fbe9e48086225135cd7490938_FanDuel')">
+    <tr class="signal-row edge-green" data-sport="CFB" data-book="FanDuel" data-edge="0.2929" data-sigid="b068208fbe9e48086225135cd7490938_FanDuel" onclick="toggleRow('b068208fbe9e48086225135cd7490938_FanDuel')">
       <td><span class="sport-badge">CFB</span></td>
       <td class="game-cell">Toledo Rockets @ Buffalo Bulls<div class="game-time">Dec 05 05:00 PM UTC</div></td>
       <td>FanDuel</td>
-      <td data-sortval="0.2844"><strong class="edge-green">🟢 28.4%</strong></td>
+      <td data-sortval="0.2929"><strong class="edge-green">🟢 29.3%</strong></td>
       <td>57.0%</td>
-      <td>28.6%</td>
+      <td>27.7%</td>
       <td><strong>Buffalo Bulls ML</strong></td>
     </tr>
     <tr id="detail-b068208fbe9e48086225135cd7490938_FanDuel" class="detail-row" style="display:none">
@@ -345,7 +373,7 @@
             </div>
             <div class="detail-section">
               <h4>Odds</h4>
-              <p>Home: <code>+235</code> | Away: <code>-295</code></p>
+              <p>Home: <code>+245</code> | Away: <code>-310</code></p>
               <span class="kalshi-none">&mdash; No Kalshi match</span>
             </div>
           </div>
@@ -493,90 +521,6 @@
         </div>
       </td>
     </tr>
-    <tr class="signal-row edge-green" data-sport="NFL" data-book="DraftKings" data-edge="0.253" data-sigid="690e2ee2ed5f0875f7cbaecdc51373f5_DraftKings" onclick="toggleRow('690e2ee2ed5f0875f7cbaecdc51373f5_DraftKings')">
-      <td><span class="sport-badge">NFL</span></td>
-      <td class="game-cell">Pittsburgh Steelers @ Jacksonville Jaguars<div class="game-time">Dec 15 01:15 AM UTC</div></td>
-      <td>DraftKings</td>
-      <td data-sortval="0.253"><strong class="edge-green">🟢 25.3%</strong></td>
-      <td>52.0%</td>
-      <td>26.7%</td>
-      <td><strong>Pittsburgh Steelers ML</strong></td>
-    </tr>
-    <tr id="detail-690e2ee2ed5f0875f7cbaecdc51373f5_DraftKings" class="detail-row" style="display:none">
-      <td colspan="7">
-        <div class="detail-panel">
-          <div class="detail-grid">
-            <div class="detail-section">
-              <h4>Analysis</h4>
-              <p>Teams evenly matched across modeled factors</p>
-              <div class="missing-factors">Missing data: home_standings, away_standings, rest_data, recent_form, scoring_margin</div>
-            </div>
-            <div class="detail-section">
-              <h4>Odds</h4>
-              <p>Home: <code>-321</code> | Away: <code>+260</code></p>
-              <span class="kalshi-none">&mdash; No Kalshi match</span>
-            </div>
-          </div>
-          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.060</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
-        </div>
-      </td>
-    </tr>
-    <tr class="signal-row edge-green" data-sport="NBA" data-book="FanDuel" data-edge="0.2522" data-sigid="efc7c7c4a8de1f77ebb8ecd5d7282038_FanDuel" onclick="toggleRow('efc7c7c4a8de1f77ebb8ecd5d7282038_FanDuel')">
-      <td><span class="sport-badge">NBA</span></td>
-      <td class="game-cell">San Antonio Spurs @ Dallas Mavericks<div class="game-time">Dec 05 02:40 AM UTC</div></td>
-      <td>FanDuel</td>
-      <td data-sortval="0.2522"><strong class="edge-green">🟢 25.2%</strong></td>
-      <td>50.5%</td>
-      <td>25.3%</td>
-      <td><strong>Dallas Mavericks ML</strong></td>
-    </tr>
-    <tr id="detail-efc7c7c4a8de1f77ebb8ecd5d7282038_FanDuel" class="detail-row" style="display:none">
-      <td colspan="7">
-        <div class="detail-panel">
-          <div class="detail-grid">
-            <div class="detail-section">
-              <h4>Analysis</h4>
-              <p>Home court advantage applied; Injury drag: -0.025</p>
-              <div class="missing-factors">Missing data: home_standings, away_standings, rest_data, recent_form, scoring_stats</div>
-            </div>
-            <div class="detail-section">
-              <h4>Odds</h4>
-              <p>Home: <code>+280</code> | Away: <code>-350</code></p>
-              <span class="kalshi-none">&mdash; No Kalshi match</span>
-            </div>
-          </div>
-          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_court: +0.030</span><span class="factor-item">rest: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.025</span><span class="factor-item">net_rating: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
-        </div>
-      </td>
-    </tr>
-    <tr class="signal-row edge-green" data-sport="NFL" data-book="FanDuel" data-edge="0.2517" data-sigid="a5495c3360b3bb13da76ba23a675c9ef_FanDuel" onclick="toggleRow('a5495c3360b3bb13da76ba23a675c9ef_FanDuel')">
-      <td><span class="sport-badge">NFL</span></td>
-      <td class="game-cell">San Francisco 49ers @ New York Giants<div class="game-time">Dec 06 06:00 PM UTC</div></td>
-      <td>FanDuel</td>
-      <td data-sortval="0.2517"><strong class="edge-green">🟢 25.2%</strong></td>
-      <td>51.9%</td>
-      <td>26.7%</td>
-      <td><strong>New York Giants ML</strong></td>
-    </tr>
-    <tr id="detail-a5495c3360b3bb13da76ba23a675c9ef_FanDuel" class="detail-row" style="display:none">
-      <td colspan="7">
-        <div class="detail-panel">
-          <div class="detail-grid">
-            <div class="detail-section">
-              <h4>Analysis</h4>
-              <p>Win rate edge: away (70.00% vs 90.91%)</p>
-              <div class="missing-factors">Missing data: scoring_margin</div>
-            </div>
-            <div class="detail-section">
-              <h4>Odds</h4>
-              <p>Home: <code>+260</code> | Away: <code>-320</code></p>
-              <span class="kalshi-none">&mdash; No Kalshi match</span>
-            </div>
-          </div>
-          <div class="factor-grid"><span class="factor-item">win_rate_diff: -0.084</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: +0.062</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
-        </div>
-      </td>
-    </tr>
     <tr class="signal-row edge-green" data-sport="NFL" data-book="DraftKings" data-edge="0.2502" data-sigid="669a7b568c2a64f9a136dadb0eda1da8_DraftKings" onclick="toggleRow('669a7b568c2a64f9a136dadb0eda1da8_DraftKings')">
       <td><span class="sport-badge">NFL</span></td>
       <td class="game-cell">New England Patriots @ New York Jets<div class="game-time">Dec 27 06:00 PM UTC</div></td>
@@ -661,6 +605,90 @@
         </div>
       </td>
     </tr>
+    <tr class="signal-row edge-green" data-sport="NFL" data-book="DraftKings" data-edge="0.2288" data-sigid="26bf8e165d2d273ed0772a355f07ab16_DraftKings" onclick="toggleRow('26bf8e165d2d273ed0772a355f07ab16_DraftKings')">
+      <td><span class="sport-badge">NFL</span></td>
+      <td class="game-cell">Houston Texans @ Pittsburgh Steelers<div class="game-time">Dec 07 01:20 AM UTC</div></td>
+      <td>DraftKings</td>
+      <td data-sortval="0.2288"><strong class="edge-green">🟢 22.9%</strong></td>
+      <td>68.4%</td>
+      <td>45.5%</td>
+      <td><strong>Pittsburgh Steelers ML</strong></td>
+    </tr>
+    <tr id="detail-26bf8e165d2d273ed0772a355f07ab16_DraftKings" class="detail-row" style="display:none">
+      <td colspan="7">
+        <div class="detail-panel">
+          <div class="detail-grid">
+            <div class="detail-section">
+              <h4>Analysis</h4>
+              <p>Win rate edge: home (63.64% vs 45.45%)</p>
+              <div class="missing-factors">Missing data: scoring_margin</div>
+            </div>
+            <div class="detail-section">
+              <h4>Odds</h4>
+              <p>Home: <code>+112</code> | Away: <code>-130</code></p>
+              <span class="kalshi-none">&mdash; No Kalshi match</span>
+            </div>
+          </div>
+          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.073</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.016</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: +0.055</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
+        </div>
+      </td>
+    </tr>
+    <tr class="signal-row edge-green" data-sport="NFL" data-book="FanDuel" data-edge="0.2264" data-sigid="a5495c3360b3bb13da76ba23a675c9ef_FanDuel" onclick="toggleRow('a5495c3360b3bb13da76ba23a675c9ef_FanDuel')">
+      <td><span class="sport-badge">NFL</span></td>
+      <td class="game-cell">San Francisco 49ers @ New York Giants<div class="game-time">Dec 06 06:00 PM UTC</div></td>
+      <td>FanDuel</td>
+      <td data-sortval="0.2264"><strong class="edge-green">🟢 22.6%</strong></td>
+      <td>50.9%</td>
+      <td>28.2%</td>
+      <td><strong>New York Giants ML</strong></td>
+    </tr>
+    <tr id="detail-a5495c3360b3bb13da76ba23a675c9ef_FanDuel" class="detail-row" style="display:none">
+      <td colspan="7">
+        <div class="detail-panel">
+          <div class="detail-grid">
+            <div class="detail-section">
+              <h4>Analysis</h4>
+              <p>Win rate edge: away (70.00% vs 90.91%)</p>
+              <div class="missing-factors">Missing data: scoring_margin</div>
+            </div>
+            <div class="detail-section">
+              <h4>Odds</h4>
+              <p>Home: <code>+240</code> | Away: <code>-295</code></p>
+              <span class="kalshi-none">&mdash; No Kalshi match</span>
+            </div>
+          </div>
+          <div class="factor-grid"><span class="factor-item">win_rate_diff: -0.084</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: +0.052</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
+        </div>
+      </td>
+    </tr>
+    <tr class="signal-row edge-green" data-sport="NFL" data-book="DraftKings" data-edge="0.2263" data-sigid="690e2ee2ed5f0875f7cbaecdc51373f5_DraftKings" onclick="toggleRow('690e2ee2ed5f0875f7cbaecdc51373f5_DraftKings')">
+      <td><span class="sport-badge">NFL</span></td>
+      <td class="game-cell">Pittsburgh Steelers @ Jacksonville Jaguars<div class="game-time">Dec 15 01:15 AM UTC</div></td>
+      <td>DraftKings</td>
+      <td data-sortval="0.2263"><strong class="edge-green">🟢 22.6%</strong></td>
+      <td>50.0%</td>
+      <td>27.4%</td>
+      <td><strong>Pittsburgh Steelers ML</strong></td>
+    </tr>
+    <tr id="detail-690e2ee2ed5f0875f7cbaecdc51373f5_DraftKings" class="detail-row" style="display:none">
+      <td colspan="7">
+        <div class="detail-panel">
+          <div class="detail-grid">
+            <div class="detail-section">
+              <h4>Analysis</h4>
+              <p>Teams evenly matched across modeled factors</p>
+              <div class="missing-factors">Missing data: home_standings, away_standings, rest_data, recent_form, scoring_margin</div>
+            </div>
+            <div class="detail-section">
+              <h4>Odds</h4>
+              <p>Home: <code>-310</code> | Away: <code>+251</code></p>
+              <span class="kalshi-none">&mdash; No Kalshi match</span>
+            </div>
+          </div>
+          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.040</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
+        </div>
+      </td>
+    </tr>
     <tr class="signal-row edge-green" data-sport="NFL" data-book="DraftKings" data-edge="0.2241" data-sigid="a31f461ccd92e1072f23ccfae281ae9a_DraftKings" onclick="toggleRow('a31f461ccd92e1072f23ccfae281ae9a_DraftKings')">
       <td><span class="sport-badge">NFL</span></td>
       <td class="game-cell">Tennessee Titans @ Detroit Lions<div class="game-time">Dec 13 06:00 PM UTC</div></td>
@@ -714,34 +742,6 @@
             </div>
           </div>
           <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.055</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
-        </div>
-      </td>
-    </tr>
-    <tr class="signal-row edge-green" data-sport="NFL" data-book="DraftKings" data-edge="0.2174" data-sigid="26bf8e165d2d273ed0772a355f07ab16_DraftKings" onclick="toggleRow('26bf8e165d2d273ed0772a355f07ab16_DraftKings')">
-      <td><span class="sport-badge">NFL</span></td>
-      <td class="game-cell">Houston Texans @ Pittsburgh Steelers<div class="game-time">Dec 07 01:20 AM UTC</div></td>
-      <td>DraftKings</td>
-      <td data-sortval="0.2174"><strong class="edge-green">🟢 21.7%</strong></td>
-      <td>66.4%</td>
-      <td>44.6%</td>
-      <td><strong>Pittsburgh Steelers ML</strong></td>
-    </tr>
-    <tr id="detail-26bf8e165d2d273ed0772a355f07ab16_DraftKings" class="detail-row" style="display:none">
-      <td colspan="7">
-        <div class="detail-panel">
-          <div class="detail-grid">
-            <div class="detail-section">
-              <h4>Analysis</h4>
-              <p>Win rate edge: home (63.64% vs 45.45%)</p>
-              <div class="missing-factors">Missing data: scoring_margin</div>
-            </div>
-            <div class="detail-section">
-              <h4>Odds</h4>
-              <p>Home: <code>+116</code> | Away: <code>-135</code></p>
-              <span class="kalshi-none">&mdash; No Kalshi match</span>
-            </div>
-          </div>
-          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.073</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.016</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: +0.035</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
         </div>
       </td>
     </tr>
@@ -913,6 +913,34 @@
         </div>
       </td>
     </tr>
+    <tr class="signal-row edge-orange" data-sport="NFL" data-book="FanDuel" data-edge="0.1994" data-sigid="f5ab9d8455daf9e2a6c4c443fe0cd19f_FanDuel" onclick="toggleRow('f5ab9d8455daf9e2a6c4c443fe0cd19f_FanDuel')">
+      <td><span class="sport-badge">NFL</span></td>
+      <td class="game-cell">New York Giants @ Seattle Seahawks<div class="game-time">Dec 13 09:25 PM UTC</div></td>
+      <td>FanDuel</td>
+      <td data-sortval="0.1994"><strong class="edge-orange">🟠 19.9%</strong></td>
+      <td>46.2%</td>
+      <td>26.3%</td>
+      <td><strong>New York Giants ML</strong></td>
+    </tr>
+    <tr id="detail-f5ab9d8455daf9e2a6c4c443fe0cd19f_FanDuel" class="detail-row" style="display:none">
+      <td colspan="7">
+        <div class="detail-panel">
+          <div class="detail-grid">
+            <div class="detail-section">
+              <h4>Analysis</h4>
+              <p>Teams evenly matched across modeled factors</p>
+              <div class="missing-factors">Missing data: home_standings, away_standings, rest_data, recent_form, scoring_margin</div>
+            </div>
+            <div class="detail-section">
+              <h4>Odds</h4>
+              <p>Home: <code>-330</code> | Away: <code>+265</code></p>
+              <span class="kalshi-none">&mdash; No Kalshi match</span>
+            </div>
+          </div>
+          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.003</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
+        </div>
+      </td>
+    </tr>
     <tr class="signal-row edge-orange" data-sport="NFL" data-book="DraftKings" data-edge="0.1965" data-sigid="c94419ba8fb818fc36a5b21b526aab75_DraftKings" onclick="toggleRow('c94419ba8fb818fc36a5b21b526aab75_DraftKings')">
       <td><span class="sport-badge">NFL</span></td>
       <td class="game-cell">Detroit Lions @ Atlanta Falcons<div class="game-time">Dec 06 06:00 PM UTC</div></td>
@@ -1025,34 +1053,6 @@
         </div>
       </td>
     </tr>
-    <tr class="signal-row edge-orange" data-sport="NFL" data-book="FanDuel" data-edge="0.1769" data-sigid="f5ab9d8455daf9e2a6c4c443fe0cd19f_FanDuel" onclick="toggleRow('f5ab9d8455daf9e2a6c4c443fe0cd19f_FanDuel')">
-      <td><span class="sport-badge">NFL</span></td>
-      <td class="game-cell">New York Giants @ Seattle Seahawks<div class="game-time">Dec 13 09:25 PM UTC</div></td>
-      <td>FanDuel</td>
-      <td data-sortval="0.1769"><strong class="edge-orange">🟠 17.7%</strong></td>
-      <td>44.0%</td>
-      <td>26.3%</td>
-      <td><strong>New York Giants ML</strong></td>
-    </tr>
-    <tr id="detail-f5ab9d8455daf9e2a6c4c443fe0cd19f_FanDuel" class="detail-row" style="display:none">
-      <td colspan="7">
-        <div class="detail-panel">
-          <div class="detail-grid">
-            <div class="detail-section">
-              <h4>Analysis</h4>
-              <p>Teams evenly matched across modeled factors</p>
-              <div class="missing-factors">Missing data: home_standings, away_standings, rest_data, recent_form, scoring_margin</div>
-            </div>
-            <div class="detail-section">
-              <h4>Odds</h4>
-              <p>Home: <code>-330</code> | Away: <code>+265</code></p>
-              <span class="kalshi-none">&mdash; No Kalshi match</span>
-            </div>
-          </div>
-          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: +0.020</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
-        </div>
-      </td>
-    </tr>
     <tr class="signal-row edge-orange" data-sport="NFL" data-book="FanDuel" data-edge="0.1761" data-sigid="6174916c7e2df8d1b80a88cfbd259d44_FanDuel" onclick="toggleRow('6174916c7e2df8d1b80a88cfbd259d44_FanDuel')">
       <td><span class="sport-badge">NFL</span></td>
       <td class="game-cell">Los Angeles Rams @ San Francisco 49ers<div class="game-time">Dec 13 09:25 PM UTC</div></td>
@@ -1078,6 +1078,34 @@
             </div>
           </div>
           <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.100</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.020</span><span class="factor-item">h2h: +0.000</span></div>
+        </div>
+      </td>
+    </tr>
+    <tr class="signal-row edge-orange" data-sport="NFL" data-book="DraftKings" data-edge="0.1747" data-sigid="b447fab53534af892f98a74eae26c1c6_DraftKings" onclick="toggleRow('b447fab53534af892f98a74eae26c1c6_DraftKings')">
+      <td><span class="sport-badge">NFL</span></td>
+      <td class="game-cell">Cincinnati Bengals @ Cleveland Browns<div class="game-time">Dec 06 06:00 PM UTC</div></td>
+      <td>DraftKings</td>
+      <td data-sortval="0.1747"><strong class="edge-orange">🟠 17.5%</strong></td>
+      <td>43.2%</td>
+      <td>25.7%</td>
+      <td><strong>Cleveland Browns ML</strong></td>
+    </tr>
+    <tr id="detail-b447fab53534af892f98a74eae26c1c6_DraftKings" class="detail-row" style="display:none">
+      <td colspan="7">
+        <div class="detail-panel">
+          <div class="detail-grid">
+            <div class="detail-section">
+              <h4>Analysis</h4>
+              <p>Win rate edge: away (54.55% vs 72.73%); Divisional game — spread compressed</p>
+              <div class="missing-factors">Missing data: scoring_margin</div>
+            </div>
+            <div class="detail-section">
+              <h4>Odds</h4>
+              <p>Home: <code>+274</code> | Away: <code>-340</code></p>
+              <span class="kalshi-none">&mdash; No Kalshi match</span>
+            </div>
+          </div>
+          <div class="factor-grid"><span class="factor-item">win_rate_diff: -0.073</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: -0.008</span><span class="factor-item">recent_form: -0.050</span><span class="factor-item">injuries: +0.003</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.020</span><span class="factor-item">h2h: +0.000</span></div>
         </div>
       </td>
     </tr>
@@ -1109,34 +1137,6 @@
         </div>
       </td>
     </tr>
-    <tr class="signal-row edge-orange" data-sport="NFL" data-book="DraftKings" data-edge="0.1674" data-sigid="c186c605febd6370b292469c9151cfb3_DraftKings" onclick="toggleRow('c186c605febd6370b292469c9151cfb3_DraftKings')">
-      <td><span class="sport-badge">NFL</span></td>
-      <td class="game-cell">Carolina Panthers @ Minnesota Vikings<div class="game-time">Dec 06 09:25 PM UTC</div></td>
-      <td>DraftKings</td>
-      <td data-sortval="0.1674"><strong class="edge-orange">🟠 16.7%</strong></td>
-      <td>48.2%</td>
-      <td>31.5%</td>
-      <td><strong>Carolina Panthers ML</strong></td>
-    </tr>
-    <tr id="detail-c186c605febd6370b292469c9151cfb3_DraftKings" class="detail-row" style="display:none">
-      <td colspan="7">
-        <div class="detail-panel">
-          <div class="detail-grid">
-            <div class="detail-section">
-              <h4>Analysis</h4>
-              <p>Teams evenly matched across modeled factors</p>
-              <div class="missing-factors">Missing data: home_standings, away_standings, rest_data, recent_form, scoring_margin</div>
-            </div>
-            <div class="detail-section">
-              <h4>Odds</h4>
-              <p>Home: <code>-248</code> | Away: <code>+205</code></p>
-              <span class="kalshi-none">&mdash; No Kalshi match</span>
-            </div>
-          </div>
-          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.022</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
-        </div>
-      </td>
-    </tr>
     <tr class="signal-row edge-orange" data-sport="NFL" data-book="DraftKings" data-edge="0.1665" data-sigid="d7da5587a88a7fc35c36b453d3264d5a_DraftKings" onclick="toggleRow('d7da5587a88a7fc35c36b453d3264d5a_DraftKings')">
       <td><span class="sport-badge">NFL</span></td>
       <td class="game-cell">Pittsburgh Steelers @ Baltimore Ravens<div class="game-time">Jan 10 06:00 PM UTC</div></td>
@@ -1162,34 +1162,6 @@
             </div>
           </div>
           <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.018</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: -0.020</span><span class="factor-item">h2h: +0.000</span></div>
-        </div>
-      </td>
-    </tr>
-    <tr class="signal-row edge-orange" data-sport="NBA" data-book="FanDuel" data-edge="0.1628" data-sigid="c831f17ecf92e2899770e70dd077daad_FanDuel" onclick="toggleRow('c831f17ecf92e2899770e70dd077daad_FanDuel')">
-      <td><span class="sport-badge">NBA</span></td>
-      <td class="game-cell">Memphis Grizzlies @ Portland Trail Blazers<div class="game-time">Dec 06 03:10 AM UTC</div></td>
-      <td>FanDuel</td>
-      <td data-sortval="0.1628"><strong class="edge-orange">🟠 16.3%</strong></td>
-      <td>48.5%</td>
-      <td>32.2%</td>
-      <td><strong>Memphis Grizzlies ML</strong></td>
-    </tr>
-    <tr id="detail-c831f17ecf92e2899770e70dd077daad_FanDuel" class="detail-row" style="display:none">
-      <td colspan="7">
-        <div class="detail-panel">
-          <div class="detail-grid">
-            <div class="detail-section">
-              <h4>Analysis</h4>
-              <p>Home court advantage applied</p>
-              <div class="missing-factors">Missing data: home_standings, away_standings, rest_data, recent_form, scoring_stats</div>
-            </div>
-            <div class="detail-section">
-              <h4>Odds</h4>
-              <p>Home: <code>-240</code> | Away: <code>+198</code></p>
-              <span class="kalshi-none">&mdash; No Kalshi match</span>
-            </div>
-          </div>
-          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_court: +0.030</span><span class="factor-item">rest: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.015</span><span class="factor-item">net_rating: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
         </div>
       </td>
     </tr>
@@ -1221,31 +1193,59 @@
         </div>
       </td>
     </tr>
-    <tr class="signal-row edge-orange" data-sport="NFL" data-book="FanDuel" data-edge="0.1562" data-sigid="0db4646c964ecdff19957373fe707546_FanDuel" onclick="toggleRow('0db4646c964ecdff19957373fe707546_FanDuel')">
+    <tr class="signal-row edge-orange" data-sport="NFL" data-book="DraftKings" data-edge="0.1611" data-sigid="c186c605febd6370b292469c9151cfb3_DraftKings" onclick="toggleRow('c186c605febd6370b292469c9151cfb3_DraftKings')">
       <td><span class="sport-badge">NFL</span></td>
-      <td class="game-cell">Dallas Cowboys @ Seattle Seahawks<div class="game-time">Dec 08 01:15 AM UTC</div></td>
-      <td>FanDuel</td>
-      <td data-sortval="0.1562"><strong class="edge-orange">🟠 15.6%</strong></td>
-      <td>41.6%</td>
-      <td>26.0%</td>
-      <td><strong>Dallas Cowboys ML</strong></td>
+      <td class="game-cell">Carolina Panthers @ Minnesota Vikings<div class="game-time">Dec 06 09:25 PM UTC</div></td>
+      <td>DraftKings</td>
+      <td data-sortval="0.1611"><strong class="edge-orange">🟠 16.1%</strong></td>
+      <td>42.4%</td>
+      <td>26.3%</td>
+      <td><strong>Carolina Panthers ML</strong></td>
     </tr>
-    <tr id="detail-0db4646c964ecdff19957373fe707546_FanDuel" class="detail-row" style="display:none">
+    <tr id="detail-c186c605febd6370b292469c9151cfb3_DraftKings" class="detail-row" style="display:none">
       <td colspan="7">
         <div class="detail-panel">
           <div class="detail-grid">
             <div class="detail-section">
               <h4>Analysis</h4>
-              <p>Win rate edge: home (54.55% vs 41.67%)</p>
+              <p>Win rate edge: home (72.73% vs 54.55%)</p>
               <div class="missing-factors">Missing data: scoring_margin</div>
             </div>
             <div class="detail-section">
               <h4>Odds</h4>
-              <p>Home: <code>-335</code> | Away: <code>+270</code></p>
+              <p>Home: <code>-329</code> | Away: <code>+266</code></p>
               <span class="kalshi-none">&mdash; No Kalshi match</span>
             </div>
           </div>
-          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.051</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: -0.020</span><span class="factor-item">recent_form: +0.030</span><span class="factor-item">injuries: -0.018</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
+          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.073</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.016</span><span class="factor-item">recent_form: -0.030</span><span class="factor-item">injuries: -0.022</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
+        </div>
+      </td>
+    </tr>
+    <tr class="signal-row edge-orange" data-sport="NFL" data-book="DraftKings" data-edge="0.1588" data-sigid="01548e41e7ba5318bb25c9bc2a32f73d_DraftKings" onclick="toggleRow('01548e41e7ba5318bb25c9bc2a32f73d_DraftKings')">
+      <td><span class="sport-badge">NFL</span></td>
+      <td class="game-cell">Minnesota Vikings @ New England Patriots<div class="game-time">Dec 11 01:15 AM UTC</div></td>
+      <td>DraftKings</td>
+      <td data-sortval="0.1588"><strong class="edge-orange">🟠 15.9%</strong></td>
+      <td>45.0%</td>
+      <td>29.1%</td>
+      <td><strong>New England Patriots ML</strong></td>
+    </tr>
+    <tr id="detail-01548e41e7ba5318bb25c9bc2a32f73d_DraftKings" class="detail-row" style="display:none">
+      <td colspan="7">
+        <div class="detail-panel">
+          <div class="detail-grid">
+            <div class="detail-section">
+              <h4>Analysis</h4>
+              <p>HOME QB OUT — significant drag applied</p>
+              <div class="missing-factors">Missing data: home_standings, away_standings, rest_data, recent_form, scoring_margin</div>
+            </div>
+            <div class="detail-section">
+              <h4>Odds</h4>
+              <p>Home: <code>+230</code> | Away: <code>-281</code></p>
+              <span class="kalshi-none">&mdash; No Kalshi match</span>
+            </div>
+          </div>
+          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.090</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
         </div>
       </td>
     </tr>
@@ -1417,31 +1417,31 @@
         </div>
       </td>
     </tr>
-    <tr class="signal-row edge-orange" data-sport="NFL" data-book="DraftKings" data-edge="0.1506" data-sigid="01548e41e7ba5318bb25c9bc2a32f73d_DraftKings" onclick="toggleRow('01548e41e7ba5318bb25c9bc2a32f73d_DraftKings')">
+    <tr class="signal-row edge-yellow" data-sport="NFL" data-book="FanDuel" data-edge="0.1483" data-sigid="dcc7b377d3b3ec990304612bbef47d3d_FanDuel" onclick="toggleRow('dcc7b377d3b3ec990304612bbef47d3d_FanDuel')">
       <td><span class="sport-badge">NFL</span></td>
-      <td class="game-cell">Minnesota Vikings @ New England Patriots<div class="game-time">Dec 11 01:15 AM UTC</div></td>
-      <td>DraftKings</td>
-      <td data-sortval="0.1506"><strong class="edge-orange">🟠 15.1%</strong></td>
-      <td>44.0%</td>
-      <td>28.9%</td>
-      <td><strong>New England Patriots ML</strong></td>
+      <td class="game-cell">New Orleans Saints @ Carolina Panthers<div class="game-time">Dec 13 06:00 PM UTC</div></td>
+      <td>FanDuel</td>
+      <td data-sortval="0.1483"><strong class="edge-yellow">🟡 14.8%</strong></td>
+      <td>42.2%</td>
+      <td>27.4%</td>
+      <td><strong>New Orleans Saints ML</strong></td>
     </tr>
-    <tr id="detail-01548e41e7ba5318bb25c9bc2a32f73d_DraftKings" class="detail-row" style="display:none">
+    <tr id="detail-dcc7b377d3b3ec990304612bbef47d3d_FanDuel" class="detail-row" style="display:none">
       <td colspan="7">
         <div class="detail-panel">
           <div class="detail-grid">
             <div class="detail-section">
               <h4>Analysis</h4>
-              <p>HOME QB OUT — significant drag applied</p>
+              <p>Divisional game — spread compressed</p>
               <div class="missing-factors">Missing data: home_standings, away_standings, rest_data, recent_form, scoring_margin</div>
             </div>
             <div class="detail-section">
               <h4>Odds</h4>
-              <p>Home: <code>+232</code> | Away: <code>-284</code></p>
+              <p>Home: <code>-310</code> | Away: <code>+250</code></p>
               <span class="kalshi-none">&mdash; No Kalshi match</span>
             </div>
           </div>
-          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.100</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
+          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: +0.058</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: -0.020</span><span class="factor-item">h2h: +0.000</span></div>
         </div>
       </td>
     </tr>
@@ -1641,13 +1641,13 @@
         </div>
       </td>
     </tr>
-    <tr class="signal-row edge-yellow" data-sport="CFB" data-book="FanDuel" data-edge="0.1395" data-sigid="30ee5ae0bc59c273c7af14e8d87d3e05_FanDuel" onclick="toggleRow('30ee5ae0bc59c273c7af14e8d87d3e05_FanDuel')">
+    <tr class="signal-row edge-yellow" data-sport="CFB" data-book="FanDuel" data-edge="0.1414" data-sigid="30ee5ae0bc59c273c7af14e8d87d3e05_FanDuel" onclick="toggleRow('30ee5ae0bc59c273c7af14e8d87d3e05_FanDuel')">
       <td><span class="sport-badge">CFB</span></td>
-      <td class="game-cell">North Dakota State Bison @ New Mexico Lobos<div class="game-time">Dec 05 02:00 AM UTC</div></td>
+      <td class="game-cell">North Dakota State Bison @ New Mexico Lobos<div class="game-time">Dec 05 02:15 AM UTC</div></td>
       <td>FanDuel</td>
-      <td data-sortval="0.1395"><strong class="edge-yellow">🟡 14.0%</strong></td>
+      <td data-sortval="0.1414"><strong class="edge-yellow">🟡 14.1%</strong></td>
       <td>43.0%</td>
-      <td>29.0%</td>
+      <td>28.9%</td>
       <td><strong>North Dakota State Bison ML</strong></td>
     </tr>
     <tr id="detail-30ee5ae0bc59c273c7af14e8d87d3e05_FanDuel" class="detail-row" style="display:none">
@@ -1661,7 +1661,7 @@
             </div>
             <div class="detail-section">
               <h4>Odds</h4>
-              <p>Home: <code>-285</code> | Away: <code>+230</code></p>
+              <p>Home: <code>-295</code> | Away: <code>+230</code></p>
               <span class="kalshi-none">&mdash; No Kalshi match</span>
             </div>
           </div>
@@ -1694,6 +1694,34 @@
             </div>
           </div>
           <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_court: +0.030</span><span class="factor-item">rest: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.010</span><span class="factor-item">net_rating: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
+        </div>
+      </td>
+    </tr>
+    <tr class="signal-row edge-yellow" data-sport="NBA" data-book="FanDuel" data-edge="0.1301" data-sigid="c831f17ecf92e2899770e70dd077daad_FanDuel" onclick="toggleRow('c831f17ecf92e2899770e70dd077daad_FanDuel')">
+      <td><span class="sport-badge">NBA</span></td>
+      <td class="game-cell">Memphis Grizzlies @ Portland Trail Blazers<div class="game-time">Dec 06 03:10 AM UTC</div></td>
+      <td>FanDuel</td>
+      <td data-sortval="0.1301"><strong class="edge-yellow">🟡 13.0%</strong></td>
+      <td>50.0%</td>
+      <td>37.0%</td>
+      <td><strong>Memphis Grizzlies ML</strong></td>
+    </tr>
+    <tr id="detail-c831f17ecf92e2899770e70dd077daad_FanDuel" class="detail-row" style="display:none">
+      <td colspan="7">
+        <div class="detail-panel">
+          <div class="detail-grid">
+            <div class="detail-section">
+              <h4>Analysis</h4>
+              <p>Home court advantage applied; Injury drag: -0.030</p>
+              <div class="missing-factors">Missing data: home_standings, away_standings, rest_data, recent_form, scoring_stats</div>
+            </div>
+            <div class="detail-section">
+              <h4>Odds</h4>
+              <p>Home: <code>-190</code> | Away: <code>+160</code></p>
+              <span class="kalshi-none">&mdash; No Kalshi match</span>
+            </div>
+          </div>
+          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_court: +0.030</span><span class="factor-item">rest: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.030</span><span class="factor-item">net_rating: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
         </div>
       </td>
     </tr>
@@ -1809,6 +1837,34 @@
         </div>
       </td>
     </tr>
+    <tr class="signal-row edge-yellow" data-sport="NFL" data-book="DraftKings" data-edge="0.1272" data-sigid="5dc9cb8fba610d682dc670ae4e7d59f3_DraftKings" onclick="toggleRow('5dc9cb8fba610d682dc670ae4e7d59f3_DraftKings')">
+      <td><span class="sport-badge">NFL</span></td>
+      <td class="game-cell">Houston Texans @ Washington Commanders<div class="game-time">Dec 13 06:00 PM UTC</div></td>
+      <td>DraftKings</td>
+      <td data-sortval="0.1272"><strong class="edge-yellow">🟡 12.7%</strong></td>
+      <td>57.0%</td>
+      <td>44.3%</td>
+      <td><strong>Washington Commanders ML</strong></td>
+    </tr>
+    <tr id="detail-5dc9cb8fba610d682dc670ae4e7d59f3_DraftKings" class="detail-row" style="display:none">
+      <td colspan="7">
+        <div class="detail-panel">
+          <div class="detail-grid">
+            <div class="detail-section">
+              <h4>Analysis</h4>
+              <p>Teams evenly matched across modeled factors</p>
+              <div class="missing-factors">Missing data: home_standings, away_standings, rest_data, recent_form, scoring_margin</div>
+            </div>
+            <div class="detail-section">
+              <h4>Odds</h4>
+              <p>Home: <code>+117</code> | Away: <code>-138</code></p>
+              <span class="kalshi-none">&mdash; No Kalshi match</span>
+            </div>
+          </div>
+          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: +0.030</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
+        </div>
+      </td>
+    </tr>
     <tr class="signal-row edge-yellow" data-sport="CFB" data-book="DraftKings" data-edge="0.1258" data-sigid="12e7bc89aa0d4e8b7670d859e27b4aa2_DraftKings" onclick="toggleRow('12e7bc89aa0d4e8b7670d859e27b4aa2_DraftKings')">
       <td><span class="sport-badge">CFB</span></td>
       <td class="game-cell">North Texas Mean Green @ UTSA Roadrunners<div class="game-time">Dec 06 01:00 AM UTC</div></td>
@@ -1865,34 +1921,6 @@
         </div>
       </td>
     </tr>
-    <tr class="signal-row edge-yellow" data-sport="CFB" data-book="DraftKings" data-edge="0.1234" data-sigid="7343d0c535f8836e761813fdfa88c9f1_DraftKings" onclick="toggleRow('7343d0c535f8836e761813fdfa88c9f1_DraftKings')">
-      <td><span class="sport-badge">CFB</span></td>
-      <td class="game-cell">Wake Forest Demon Deacons @ Miami Hurricanes<div class="game-time">Dec 05 05:00 PM UTC</div></td>
-      <td>DraftKings</td>
-      <td data-sortval="0.1234"><strong class="edge-yellow">🟡 12.3%</strong></td>
-      <td>53.0%</td>
-      <td>40.7%</td>
-      <td><strong>Wake Forest Demon Deacons ML</strong></td>
-    </tr>
-    <tr id="detail-7343d0c535f8836e761813fdfa88c9f1_DraftKings" class="detail-row" style="display:none">
-      <td colspan="7">
-        <div class="detail-panel">
-          <div class="detail-grid">
-            <div class="detail-section">
-              <h4>Analysis</h4>
-              <p>Teams evenly matched across modeled factors</p>
-              <div class="missing-factors">Missing data: ap_rankings, scoring_margin</div>
-            </div>
-            <div class="detail-section">
-              <h4>Odds</h4>
-              <p>Home: <code>-162</code> | Away: <code>+136</code></p>
-              <span class="kalshi-none">&mdash; No Kalshi match</span>
-            </div>
-          </div>
-          <div class="factor-grid"><span class="factor-item">conference_tier: +0.000</span><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">ap_ranking: +0.000</span><span class="factor-item">home_field: +0.000</span><span class="factor-item">injuries: +0.000</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">recent_form: -0.030</span><span class="factor-item">rest_travel: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
-        </div>
-      </td>
-    </tr>
     <tr class="signal-row edge-yellow" data-sport="NFL" data-book="DraftKings" data-edge="0.121" data-sigid="f8a92363386bd337975650879086cca6_DraftKings" onclick="toggleRow('f8a92363386bd337975650879086cca6_DraftKings')">
       <td><span class="sport-badge">NFL</span></td>
       <td class="game-cell">Los Angeles Chargers @ Tampa Bay Buccaneers<div class="game-time">Dec 06 06:00 PM UTC</div></td>
@@ -1918,6 +1946,62 @@
             </div>
           </div>
           <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: +0.018</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
+        </div>
+      </td>
+    </tr>
+    <tr class="signal-row edge-yellow" data-sport="NFL" data-book="FanDuel" data-edge="0.1204" data-sigid="0db4646c964ecdff19957373fe707546_FanDuel" onclick="toggleRow('0db4646c964ecdff19957373fe707546_FanDuel')">
+      <td><span class="sport-badge">NFL</span></td>
+      <td class="game-cell">Dallas Cowboys @ Seattle Seahawks<div class="game-time">Dec 08 01:15 AM UTC</div></td>
+      <td>FanDuel</td>
+      <td data-sortval="0.1204"><strong class="edge-yellow">🟡 12.0%</strong></td>
+      <td>38.4%</td>
+      <td>26.3%</td>
+      <td><strong>Dallas Cowboys ML</strong></td>
+    </tr>
+    <tr id="detail-0db4646c964ecdff19957373fe707546_FanDuel" class="detail-row" style="display:none">
+      <td colspan="7">
+        <div class="detail-panel">
+          <div class="detail-grid">
+            <div class="detail-section">
+              <h4>Analysis</h4>
+              <p>Win rate edge: home (54.55% vs 41.67%)</p>
+              <div class="missing-factors">Missing data: scoring_margin</div>
+            </div>
+            <div class="detail-section">
+              <h4>Odds</h4>
+              <p>Home: <code>-330</code> | Away: <code>+265</code></p>
+              <span class="kalshi-none">&mdash; No Kalshi match</span>
+            </div>
+          </div>
+          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.051</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: -0.020</span><span class="factor-item">recent_form: +0.030</span><span class="factor-item">injuries: +0.015</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
+        </div>
+      </td>
+    </tr>
+    <tr class="signal-row edge-yellow" data-sport="NBA" data-book="DraftKings" data-edge="0.1184" data-sigid="660e53501179ad96e6e960f9b259529e_DraftKings" onclick="toggleRow('660e53501179ad96e6e960f9b259529e_DraftKings')">
+      <td><span class="sport-badge">NBA</span></td>
+      <td class="game-cell">Boston Celtics @ Detroit Pistons<div class="game-time">Dec 06 12:40 AM UTC</div></td>
+      <td>DraftKings</td>
+      <td data-sortval="0.1184"><strong class="edge-yellow">🟡 11.8%</strong></td>
+      <td>49.5%</td>
+      <td>37.7%</td>
+      <td><strong>Detroit Pistons ML</strong></td>
+    </tr>
+    <tr id="detail-660e53501179ad96e6e960f9b259529e_DraftKings" class="detail-row" style="display:none">
+      <td colspan="7">
+        <div class="detail-panel">
+          <div class="detail-grid">
+            <div class="detail-section">
+              <h4>Analysis</h4>
+              <p>Home court advantage applied; Injury drag: -0.035</p>
+              <div class="missing-factors">Missing data: home_standings, away_standings, rest_data, recent_form, scoring_stats</div>
+            </div>
+            <div class="detail-section">
+              <h4>Odds</h4>
+              <p>Home: <code>+155</code> | Away: <code>-185</code></p>
+              <span class="kalshi-none">&mdash; No Kalshi match</span>
+            </div>
+          </div>
+          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_court: +0.030</span><span class="factor-item">rest: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.035</span><span class="factor-item">net_rating: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
         </div>
       </td>
     </tr>
@@ -2033,6 +2117,34 @@
         </div>
       </td>
     </tr>
+    <tr class="signal-row edge-yellow" data-sport="CFB" data-book="DraftKings" data-edge="0.113" data-sigid="7343d0c535f8836e761813fdfa88c9f1_DraftKings" onclick="toggleRow('7343d0c535f8836e761813fdfa88c9f1_DraftKings')">
+      <td><span class="sport-badge">CFB</span></td>
+      <td class="game-cell">Wake Forest Demon Deacons @ Miami Hurricanes<div class="game-time">Dec 05 05:00 PM UTC</div></td>
+      <td>DraftKings</td>
+      <td data-sortval="0.113"><strong class="edge-yellow">🟡 11.3%</strong></td>
+      <td>53.0%</td>
+      <td>41.7%</td>
+      <td><strong>Wake Forest Demon Deacons ML</strong></td>
+    </tr>
+    <tr id="detail-7343d0c535f8836e761813fdfa88c9f1_DraftKings" class="detail-row" style="display:none">
+      <td colspan="7">
+        <div class="detail-panel">
+          <div class="detail-grid">
+            <div class="detail-section">
+              <h4>Analysis</h4>
+              <p>Teams evenly matched across modeled factors</p>
+              <div class="missing-factors">Missing data: ap_rankings, scoring_margin</div>
+            </div>
+            <div class="detail-section">
+              <h4>Odds</h4>
+              <p>Home: <code>-155</code> | Away: <code>+130</code></p>
+              <span class="kalshi-none">&mdash; No Kalshi match</span>
+            </div>
+          </div>
+          <div class="factor-grid"><span class="factor-item">conference_tier: +0.000</span><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">ap_ranking: +0.000</span><span class="factor-item">home_field: +0.000</span><span class="factor-item">injuries: +0.000</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">recent_form: -0.030</span><span class="factor-item">rest_travel: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
+        </div>
+      </td>
+    </tr>
     <tr class="signal-row edge-yellow" data-sport="NFL" data-book="DraftKings" data-edge="0.1115" data-sigid="dcc7b377d3b3ec990304612bbef47d3d_DraftKings" onclick="toggleRow('dcc7b377d3b3ec990304612bbef47d3d_DraftKings')">
       <td><span class="sport-badge">NFL</span></td>
       <td class="game-cell">New Orleans Saints @ Carolina Panthers<div class="game-time">Dec 13 06:00 PM UTC</div></td>
@@ -2145,62 +2257,6 @@
         </div>
       </td>
     </tr>
-    <tr class="signal-row edge-yellow" data-sport="NFL" data-book="DraftKings" data-edge="0.1084" data-sigid="5dc9cb8fba610d682dc670ae4e7d59f3_DraftKings" onclick="toggleRow('5dc9cb8fba610d682dc670ae4e7d59f3_DraftKings')">
-      <td><span class="sport-badge">NFL</span></td>
-      <td class="game-cell">Houston Texans @ Washington Commanders<div class="game-time">Dec 13 06:00 PM UTC</div></td>
-      <td>DraftKings</td>
-      <td data-sortval="0.1084"><strong class="edge-yellow">🟡 10.8%</strong></td>
-      <td>55.5%</td>
-      <td>44.7%</td>
-      <td><strong>Washington Commanders ML</strong></td>
-    </tr>
-    <tr id="detail-5dc9cb8fba610d682dc670ae4e7d59f3_DraftKings" class="detail-row" style="display:none">
-      <td colspan="7">
-        <div class="detail-panel">
-          <div class="detail-grid">
-            <div class="detail-section">
-              <h4>Analysis</h4>
-              <p>Teams evenly matched across modeled factors</p>
-              <div class="missing-factors">Missing data: home_standings, away_standings, rest_data, recent_form, scoring_margin</div>
-            </div>
-            <div class="detail-section">
-              <h4>Odds</h4>
-              <p>Home: <code>+115</code> | Away: <code>-136</code></p>
-              <span class="kalshi-none">&mdash; No Kalshi match</span>
-            </div>
-          </div>
-          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: +0.015</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
-        </div>
-      </td>
-    </tr>
-    <tr class="signal-row edge-yellow" data-sport="NFL" data-book="DraftKings" data-edge="0.1069" data-sigid="b447fab53534af892f98a74eae26c1c6_DraftKings" onclick="toggleRow('b447fab53534af892f98a74eae26c1c6_DraftKings')">
-      <td><span class="sport-badge">NFL</span></td>
-      <td class="game-cell">Cincinnati Bengals @ Cleveland Browns<div class="game-time">Dec 06 06:00 PM UTC</div></td>
-      <td>DraftKings</td>
-      <td data-sortval="0.1069"><strong class="edge-yellow">🟡 10.7%</strong></td>
-      <td>36.2%</td>
-      <td>25.5%</td>
-      <td><strong>Cleveland Browns ML</strong></td>
-    </tr>
-    <tr id="detail-b447fab53534af892f98a74eae26c1c6_DraftKings" class="detail-row" style="display:none">
-      <td colspan="7">
-        <div class="detail-panel">
-          <div class="detail-grid">
-            <div class="detail-section">
-              <h4>Analysis</h4>
-              <p>Win rate edge: away (54.55% vs 72.73%); Divisional game — spread compressed</p>
-              <div class="missing-factors">Missing data: scoring_margin</div>
-            </div>
-            <div class="detail-section">
-              <h4>Odds</h4>
-              <p>Home: <code>+277</code> | Away: <code>-345</code></p>
-              <span class="kalshi-none">&mdash; No Kalshi match</span>
-            </div>
-          </div>
-          <div class="factor-grid"><span class="factor-item">win_rate_diff: -0.073</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: -0.008</span><span class="factor-item">recent_form: -0.050</span><span class="factor-item">injuries: -0.068</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.020</span><span class="factor-item">h2h: +0.000</span></div>
-        </div>
-      </td>
-    </tr>
     <tr class="signal-row edge-yellow" data-sport="NFL" data-book="DraftKings" data-edge="0.1064" data-sigid="5931eee49f5f2656a5344e1388a68816_DraftKings" onclick="toggleRow('5931eee49f5f2656a5344e1388a68816_DraftKings')">
       <td><span class="sport-badge">NFL</span></td>
       <td class="game-cell">Atlanta Falcons @ Washington Commanders<div class="game-time">Dec 20 06:00 PM UTC</div></td>
@@ -2254,34 +2310,6 @@
             </div>
           </div>
           <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_field: +0.040</span><span class="factor-item">rest_bye: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.100</span><span class="factor-item">scoring_margin: +0.000</span><span class="factor-item">weather: +0.000</span><span class="factor-item">divisional: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
-        </div>
-      </td>
-    </tr>
-    <tr class="signal-row edge-yellow" data-sport="NBA" data-book="DraftKings" data-edge="0.1047" data-sigid="660e53501179ad96e6e960f9b259529e_DraftKings" onclick="toggleRow('660e53501179ad96e6e960f9b259529e_DraftKings')">
-      <td><span class="sport-badge">NBA</span></td>
-      <td class="game-cell">Boston Celtics @ Detroit Pistons<div class="game-time">Dec 06 12:40 AM UTC</div></td>
-      <td>DraftKings</td>
-      <td data-sortval="0.1047"><strong class="edge-yellow">🟡 10.5%</strong></td>
-      <td>49.5%</td>
-      <td>39.0%</td>
-      <td><strong>Detroit Pistons ML</strong></td>
-    </tr>
-    <tr id="detail-660e53501179ad96e6e960f9b259529e_DraftKings" class="detail-row" style="display:none">
-      <td colspan="7">
-        <div class="detail-panel">
-          <div class="detail-grid">
-            <div class="detail-section">
-              <h4>Analysis</h4>
-              <p>Home court advantage applied; Injury drag: -0.035</p>
-              <div class="missing-factors">Missing data: home_standings, away_standings, rest_data, recent_form, scoring_stats</div>
-            </div>
-            <div class="detail-section">
-              <h4>Odds</h4>
-              <p>Home: <code>+146</code> | Away: <code>-174</code></p>
-              <span class="kalshi-none">&mdash; No Kalshi match</span>
-            </div>
-          </div>
-          <div class="factor-grid"><span class="factor-item">win_rate_diff: +0.000</span><span class="factor-item">home_court: +0.030</span><span class="factor-item">rest: +0.000</span><span class="factor-item">recent_form: +0.000</span><span class="factor-item">injuries: -0.035</span><span class="factor-item">net_rating: +0.000</span><span class="factor-item">h2h: +0.000</span></div>
         </div>
       </td>
     </tr>
@@ -2516,7 +2544,7 @@
           <h2>🚧 Model Coming Soon</h2>
           <p class="section-desc">This sport's model is under development. Signals will appear here when ready.</p>
         </div>
-        <div class="stub-grid"><div class="stub-sport"><h4>CBB</h4><ul><li>Brown Bears @ Bryant Bulldogs</li><li>Columbia Lions @ New Haven Chargers</li><li>Tennessee St Tigers @ Grambling St Tigers</li><li>Mt. St. Mary's Mountaineers @ Niagara Purple Eagles</li><li>Rider Broncs @ Canisius Golden Griffins</li><li>Harvard Crimson @ Duke Blue Devils</li><li>Manhattan Jaspers @ Fairfield Stags</li><li>Lafayette Leopards @ Fairleigh Dickinson Knights</li><li>Wagner Seahawks @ High Point Panthers</li><li>UConn Huskies @ Illinois Fighting Illini</li><li>Quinnipiac Bobcats @ Iona Gaels</li><li>Kansas St Wildcats @ Seton Hall Pirates</li><li>Sacred Heart Pioneers @ Marist Red Foxes</li><li>Merrimack Warriors @ Siena Saints</li><li>Bradley Braves @ North Texas Mean Green</li><li>Sam Houston St Bearkats @ Rice Owls</li><li>Florida A&M Rattlers @ Norfolk St Spartans</li><li>Hawai'i Rainbow Warriors @ Loyola Marymount Lions</li><li>Arizona Wildcats @ St. John's Red Storm</li><li>Louisville Cardinals @ Michigan Wolverines</li><li>Nebraska Cornhuskers @ Creighton Bluejays</li><li>Purdue Boilermakers @ Iowa State Cyclones</li><li>Gonzaga Bulldogs @ UCLA Bruins</li></ul></div><div class="stub-sport"><h4>NHL</h4><ul><li>San Jose Sharks @ New York Islanders</li><li>Chicago Blackhawks @ St Louis Blues</li><li>Buffalo Sabres @ Vancouver Canucks</li><li>Seattle Kraken @ Anaheim Ducks</li></ul></div></div>
+        <div class="stub-grid"><div class="stub-sport"><h4>CBB</h4><ul><li>Quinnipiac Bobcats @ Iona Gaels</li><li>Sam Houston St Bearkats @ Rice Owls</li><li>Florida A&M Rattlers @ Norfolk St Spartans</li><li>Hawai'i Rainbow Warriors @ Loyola Marymount Lions</li><li>Arizona St Sun Devils @ Oklahoma Sooners</li><li>Arizona Wildcats @ St. John's Red Storm</li><li>Memphis Tigers @ Baylor Bears</li><li>Dayton Flyers @ Florida St Seminoles</li><li>Louisville Cardinals @ Michigan Wolverines</li><li>Providence Friars @ Rhode Island Rams</li><li>Florida Atlantic Owls @ St. Bonaventure Bonnies</li><li>Appalachian St Mountaineers @ Kentucky Wildcats</li><li>Eastern Michigan Eagles @ Ball State Cardinals</li><li>Nebraska Cornhuskers @ Creighton Bluejays</li><li>Northern Kentucky Norse @ Detroit Mercy Titans</li><li>East Tennessee St Buccaneers @ VMI Keydets</li><li>Queens University Royals @ Gardner-Webb Bulldogs</li><li>Holy Cross Crusaders @ Stonehill Skyhawks</li><li>Stony Brook Seawolves @ Maine Black Bears</li><li>Youngstown St Penguins @ Robert Morris Colonials</li><li>The Citadel Bulldogs @ Western Carolina Catamounts</li><li>Western Michigan Broncos @ Bowling Green Falcons</li><li>St. Thomas (MN) Tommies @ Bucknell Bison</li><li>Norfolk St Spartans @ Campbell Fighting Camels</li><li>Illinois St Redbirds @ Chicago St Cougars</li><li>Cleveland St Vikings @ Fort Wayne Mastodons</li><li>Cornell Big Red @ Colgate Raiders</li><li>Yale Bulldogs @ Delaware Blue Hens</li><li>UMBC Retrievers @ Delaware St Hornets</li><li>La Salle Explorers @ Drexel Dragons</li><li>Radford Highlanders @ East Carolina Pirates</li><li>Western Kentucky Hilltoppers @ Evansville Purple Aces</li><li>Furman Paladins @ UNC Greensboro Spartans</li><li>LIU Sharks @ GW Revolutionaries</li><li>Georgia St Panthers @ UL Monroe Warhawks</li><li>Wright St Raiders @ Green Bay Phoenix</li><li>Hofstra Pride @ LSU Tigers</li><li>Oakland Golden Grizzlies @ IUPUI Jaguars</li><li>Incarnate Word Cardinals @ SE Louisiana Lions</li><li>Monmouth Hawks @ Lehigh Mountain Hawks</li><li>Omaha Mavericks @ Lindenwood Lions</li><li>Wisconsin Badgers @ Marquette Golden Eagles</li><li>North Carolina A&T Aggies @ Maryland-Eastern Shore Hawks</li><li>Mercyhurst Lakers @ Morgan St Bears</li><li>Presbyterian Blue Hose @ Morehead St Eagles</li><li>South Carolina Upstate Spartans @ North Carolina Central Eagles</li><li>TCU Horned Frogs @ Notre Dame Fighting Irish</li><li>Richmond Spiders @ Old Dominion Monarchs</li><li>New Mexico St Aggies @ New Mexico Lobos</li><li>Drake Bulldogs @ Michigan St Spartans</li><li>Southern Jaguars @ Fresno St Bulldogs</li><li>Ohio Bobcats @ Central Michigan Chippewas</li><li>Winthrop Eagles @ Coastal Carolina Chanticleers</li><li>Florida Int'l Golden Panthers @ Jacksonville Dolphins</li><li>Milwaukee Panthers @ Northern Illinois Huskies</li><li>Tarleton State Texans @ Pittsburgh Panthers</li><li>UTSA Roadrunners @ South Alabama Jaguars</li><li>Washington Huskies @ Utah Utes</li><li>Saint Mary's Gaels @ Oklahoma St Cowboys</li><li>Oral Roberts Golden Eagles @ Arkansas Razorbacks</li><li>Northwestern Wildcats @ BYU Cougars</li><li>Denver Pioneers @ SIU-Edwardsville Cougars</li><li>Eastern Washington Eagles @ N Colorado Bears</li><li>Wofford Terriers @ Mercer Bears</li><li>North Dakota Fighting Hawks @ UTEP Miners</li><li>USC Trojans @ Oregon Ducks</li><li>Sacramento St Hornets @ Utah Valley Wolverines</li><li>San Diego Toreros @ Wyoming Cowboys</li><li>New Hampshire Wildcats @ Boston Univ. Terriers</li><li>UNLV Rebels @ San Diego St Aztecs</li><li>Virginia Tech Hokies @ West Virginia Mountaineers</li><li>Miami (OH) RedHawks @ Buffalo Bulls</li><li>CSU Northridge Matadors @ CSU Bakersfield Roadrunners</li><li>Idaho Vandals @ Portland St Vikings</li><li>Samford Bulldogs @ Tennessee Tech Golden Eagles</li><li>UAB Blazers @ Troy Trojans</li><li>Kennesaw St Owls @ Austin Peay Governors</li><li>SMU Mustangs @ DePaul Blue Demons</li><li>Texas State Bobcats @ Houston Cougars</li><li>Kent State Golden Flashes @ Toledo Rockets</li><li>Montana Grizzlies @ Utah State Aggies</li><li>South Dakota St Jackrabbits @ Abilene Christian Wildcats</li><li>Army Knights @ Albany Great Danes</li><li>Bethune-Cookman Wildcats @ Marshall Thundering Herd</li><li>Boise State Broncos @ Wichita St Shockers</li><li>Valparaiso Beacons @ UNC Wilmington Seahawks</li><li>Middle Tennessee Blue Raiders @ Belmont Bruins</li><li>Xavier Musketeers @ Cincinnati Bearcats</li><li>Santa Clara Broncos @ Grand Canyon Antelopes</li><li>Purdue Boilermakers @ Iowa State Cyclones</li><li>Hampton Pirates @ Howard Bison</li><li>Gonzaga Bulldogs @ UCLA Bruins</li></ul></div><div class="stub-sport"><h4>NHL</h4><ul><li>Chicago Blackhawks @ St Louis Blues</li><li>Buffalo Sabres @ Vancouver Canucks</li><li>Seattle Kraken @ Anaheim Ducks</li><li>Detroit Red Wings @ Boston Bruins</li><li>Florida Panthers @ Montréal Canadiens</li><li>Columbus Blue Jackets @ Nashville Predators</li><li>New Jersey Devils @ Pittsburgh Penguins</li><li>Washington Capitals @ Calgary Flames</li><li>Tampa Bay Lightning @ Ottawa Senators</li><li>Toronto Maple Leafs @ Carolina Hurricanes</li><li>Colorado Avalanche @ New York Rangers</li><li>Winnipeg Jets @ Vegas Golden Knights</li><li>Philadelphia Flyers @ Minnesota Wild</li><li>Dallas Stars @ Vancouver Canucks</li><li>Utah Mammoth @ Los Angeles Kings</li></ul></div></div>
 
   
 
