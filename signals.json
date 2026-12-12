@@ -21140,9 +21140,9 @@
     "commence_time": "2026-12-20T18:00:00Z",
     "book": "DraftKings",
     "recommendation": "Atlanta Falcons ML",
-    "our_probability": 0.485,
+    "our_probability": 0.4375,
     "implied_probability": 0.3235,
-    "edge": 0.1615,
+    "edge": 0.114,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -21157,7 +21157,7 @@
       "home_field": 0.04,
       "rest_bye": 0.0,
       "recent_form": 0.0,
-      "injuries": -0.025,
+      "injuries": 0.0225,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -21169,7 +21169,7 @@
     "home_odds": -238,
     "away_odds": 197,
     "game_id": "5931eee49f5f2656a5344e1388a68816",
-    "generated_at": "2026-12-10T09:12:29.644149+00:00",
+    "generated_at": "2026-12-12T10:53:24.975719+00:00",
     "result": null
   },
   {
@@ -21293,8 +21293,8 @@
     "book": "DraftKings",
     "recommendation": "Las Vegas Raiders ML",
     "our_probability": 0.4875,
-    "implied_probability": 0.3447,
-    "edge": 0.1428,
+    "implied_probability": 0.3455,
+    "edge": 0.142,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -21318,10 +21318,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": 179,
+    "home_odds": 178,
     "away_odds": -214,
     "game_id": "9f507007b9c0a7082c1471a5fa841336",
-    "generated_at": "2026-12-11T10:46:49.393163+00:00",
+    "generated_at": "2026-12-12T10:53:25.112641+00:00",
     "result": null
   },
   {
@@ -26039,24 +26039,20 @@
     "commence_time": "2026-12-13T18:00:00Z",
     "book": "DraftKings",
     "recommendation": "Cleveland Browns ML",
-    "our_probability": 0.64,
-    "implied_probability": 0.5261,
-    "edge": 0.1139,
+    "our_probability": 0.7475,
+    "implied_probability": 0.6077,
+    "edge": 0.1398,
     "confidence": "low",
     "missing_factors": [
-      "home_standings",
-      "away_standings",
-      "rest_data",
-      "recent_form",
       "scoring_margin"
     ],
-    "sme_reasoning": "Teams evenly matched across modeled factors",
+    "sme_reasoning": "Win rate edge: home (58.33% vs 25.00%)",
     "factor_deltas": {
-      "win_rate_diff": 0.0,
+      "win_rate_diff": 0.1,
       "home_field": 0.04,
       "rest_bye": 0.0,
-      "recent_form": 0.0,
-      "injuries": 0.1,
+      "recent_form": 0.05,
+      "injuries": 0.0575,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -26065,10 +26061,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": -122,
-    "away_odds": 102,
+    "home_odds": -172,
+    "away_odds": 145,
     "game_id": "f7fba6b1804e02292ee0ce4738484258",
-    "generated_at": "2026-09-12T17:55:47.861234+00:00",
+    "generated_at": "2026-12-12T10:53:24.793204+00:00",
     "result": null
   },
   {
@@ -61635,7 +61631,7 @@
     "home_odds": -265,
     "away_odds": 215,
     "game_id": "caa5491e80a29e45e2c769070ec1c5eb",
-    "generated_at": "2026-12-11T10:46:50.070403+00:00",
+    "generated_at": "2026-12-12T10:53:26.081662+00:00",
     "result": null
   },
   {
@@ -61947,7 +61943,7 @@
     "home_odds": 110,
     "away_odds": -132,
     "game_id": "68a4f15bd92b2fba6805710e62db9180",
-    "generated_at": "2026-12-06T22:30:12.573387+00:00",
+    "generated_at": "2026-12-12T10:53:26.543305+00:00",
     "result": null
   },
   {
@@ -61986,7 +61982,7 @@
     "home_odds": 120,
     "away_odds": -142,
     "game_id": "3a6f1aa778073678bf480e7ea6a4f2a5",
-    "generated_at": "2026-12-11T10:46:50.771590+00:00",
+    "generated_at": "2026-12-12T10:53:26.632189+00:00",
     "result": null
   },
   {
@@ -62025,7 +62021,7 @@
     "home_odds": 128,
     "away_odds": -152,
     "game_id": "74d55d760fa01449a948b2394e5f9b75",
-    "generated_at": "2026-12-11T10:46:50.829451+00:00",
+    "generated_at": "2026-12-12T10:53:26.689394+00:00",
     "result": null
   },
   {
@@ -62152,8 +62148,8 @@
     "book": "DraftKings",
     "recommendation": "Wake Forest Demon Deacons ML",
     "our_probability": 0.57,
-    "implied_probability": 0.417,
-    "edge": 0.153,
+    "implied_probability": 0.3908,
+    "edge": 0.1792,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -62178,10 +62174,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": 130,
-    "away_odds": -155,
+    "home_odds": 145,
+    "away_odds": -175,
     "game_id": "5baeead62b33b3045724e68cfa228992",
-    "generated_at": "2026-12-11T10:46:50.947429+00:00",
+    "generated_at": "2026-12-12T10:53:26.826070+00:00",
     "result": null
   },
   {
@@ -62331,9 +62327,9 @@
     "commence_time": "2026-12-13T21:05:00Z",
     "book": "FanDuel",
     "recommendation": "Las Vegas Raiders ML",
-    "our_probability": 0.725,
-    "implied_probability": 0.5965,
-    "edge": 0.1285,
+    "our_probability": 0.695,
+    "implied_probability": 0.5934,
+    "edge": 0.1016,
     "confidence": "low",
     "missing_factors": [
       "scoring_margin"
@@ -62344,7 +62340,7 @@
       "home_field": 0.04,
       "rest_bye": 0.02,
       "recent_form": 0.03,
-      "injuries": 0.055,
+      "injuries": 0.025,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": -0.02,
@@ -62353,10 +62349,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": -164,
-    "away_odds": 138,
+    "home_odds": -162,
+    "away_odds": 136,
     "game_id": "484c491dc1dee090d740ba077b7d9709",
-    "generated_at": "2026-12-11T10:46:49.159102+00:00",
+    "generated_at": "2026-12-12T10:53:24.885308+00:00",
     "result": null
   },
   {
@@ -62403,9 +62399,9 @@
     "commence_time": "2026-12-15T01:15:00Z",
     "book": "FanDuel",
     "recommendation": "Pittsburgh Steelers ML",
-    "our_probability": 0.4495,
+    "our_probability": 0.457,
     "implied_probability": 0.2672,
-    "edge": 0.1823,
+    "edge": 0.1898,
     "confidence": "low",
     "missing_factors": [
       "scoring_margin"
@@ -62416,7 +62412,7 @@
       "home_field": 0.04,
       "rest_bye": 0.008,
       "recent_form": 0.0,
-      "injuries": 0.0025,
+      "injuries": -0.005,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -62428,7 +62424,7 @@
     "home_odds": -320,
     "away_odds": 260,
     "game_id": "690e2ee2ed5f0875f7cbaecdc51373f5",
-    "generated_at": "2026-12-11T10:46:49.276437+00:00",
+    "generated_at": "2026-12-12T10:53:24.930647+00:00",
     "result": null
   },
   {
@@ -62438,8 +62434,8 @@
     "book": "DraftKings",
     "recommendation": "Middle Tennessee Blue Raiders ML",
     "our_probability": 0.57,
-    "implied_probability": 0.3908,
-    "edge": 0.1792,
+    "implied_probability": 0.3691,
+    "edge": 0.2009,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -62464,10 +62460,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": 145,
-    "away_odds": -175,
+    "home_odds": 160,
+    "away_odds": -192,
     "game_id": "8bf72d4cb8d7d39f79e05702829dedd9",
-    "generated_at": "2026-12-11T10:46:50.128495+00:00",
+    "generated_at": "2026-12-12T10:53:26.126898+00:00",
     "result": null
   },
   {
@@ -62506,7 +62502,7 @@
     "home_odds": 120,
     "away_odds": -142,
     "game_id": "1d8ed3ff037e6fa3ff36d672ef0468ee",
-    "generated_at": "2026-12-11T10:46:50.478949+00:00",
+    "generated_at": "2026-12-12T10:53:26.408395+00:00",
     "result": null
   },
   {
@@ -62516,8 +62512,8 @@
     "book": "DraftKings",
     "recommendation": "Pittsburgh Panthers ML",
     "our_probability": 0.57,
-    "implied_probability": 0.4486,
-    "edge": 0.1214,
+    "implied_probability": 0.3836,
+    "edge": 0.1864,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -62542,10 +62538,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": 114,
-    "away_odds": -135,
+    "home_odds": 150,
+    "away_odds": -180,
     "game_id": "59f9bd5bf7d7825ad41dc7ac9d7a331d",
-    "generated_at": "2026-12-09T05:19:38.209689+00:00",
+    "generated_at": "2026-12-12T10:53:26.452699+00:00",
     "result": null
   },
   {
@@ -62633,8 +62629,8 @@
     "book": "FanDuel",
     "recommendation": "Louisville Cardinals ML",
     "our_probability": 0.43,
-    "implied_probability": 0.2714,
-    "edge": 0.1586,
+    "implied_probability": 0.2956,
+    "edge": 0.1344,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -62659,10 +62655,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": -310,
-    "away_odds": 255,
+    "home_odds": -275,
+    "away_odds": 225,
     "game_id": "bf2ce709283431569460ec0071bc947b",
-    "generated_at": "2026-12-11T10:46:50.713172+00:00",
+    "generated_at": "2026-12-12T10:53:26.588323+00:00",
     "result": null
   },
   {
@@ -62740,7 +62736,7 @@
     "home_odds": 164,
     "away_odds": -198,
     "game_id": "497a309c88d6879588346836f8b74c4f",
-    "generated_at": "2026-12-11T10:46:51.013057+00:00",
+    "generated_at": "2026-12-12T10:53:26.871766+00:00",
     "result": null
   },
   {
@@ -62779,7 +62775,7 @@
     "home_odds": -258,
     "away_odds": 210,
     "game_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
-    "generated_at": "2026-12-11T10:46:51.073773+00:00",
+    "generated_at": "2026-12-12T10:53:26.960933+00:00",
     "result": null
   },
   {
@@ -62932,9 +62928,9 @@
     "commence_time": "2026-12-20T21:25:00Z",
     "book": "FanDuel",
     "recommendation": "Dallas Cowboys ML",
-    "our_probability": 0.405,
+    "our_probability": 0.4025,
     "implied_probability": 0.2825,
-    "edge": 0.1225,
+    "edge": 0.12,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -62949,7 +62945,7 @@
       "home_field": 0.04,
       "rest_bye": 0.0,
       "recent_form": 0.0,
-      "injuries": 0.055,
+      "injuries": 0.0575,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -62961,7 +62957,7 @@
     "home_odds": -295,
     "away_odds": 240,
     "game_id": "77396e9d565860fbfd05779028223a8a",
-    "generated_at": "2026-12-11T10:46:49.335181+00:00",
+    "generated_at": "2026-12-12T10:53:25.066720+00:00",
     "result": null
   },
   {
@@ -63009,8 +63005,8 @@
     "book": "DraftKings",
     "recommendation": "Kennesaw State Owls ML",
     "our_probability": 0.43,
-    "implied_probability": 0.2864,
-    "edge": 0.1436,
+    "implied_probability": 0.3092,
+    "edge": 0.1208,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -63035,10 +63031,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": -290,
-    "away_odds": 235,
+    "home_odds": -258,
+    "away_odds": 210,
     "game_id": "2b9c57781640f89a366cb84deb8ca152",
-    "generated_at": "2026-12-11T10:46:49.953574+00:00",
+    "generated_at": "2026-12-12T10:53:25.988697+00:00",
     "result": null
   },
   {
@@ -63077,7 +63073,7 @@
     "home_odds": 130,
     "away_odds": -155,
     "game_id": "bb3628c3e954ea7dfbb3b4469b7a1259",
-    "generated_at": "2026-12-11T10:46:50.011903+00:00",
+    "generated_at": "2026-12-12T10:53:26.035743+00:00",
     "result": null
   },
   {
@@ -63116,7 +63112,7 @@
     "home_odds": 120,
     "away_odds": -142,
     "game_id": "f009fa70a49dbbb086cac6fd37683994",
-    "generated_at": "2026-12-11T10:46:50.186880+00:00",
+    "generated_at": "2026-12-12T10:53:26.179226+00:00",
     "result": null
   },
   {
@@ -63155,7 +63151,7 @@
     "home_odds": -298,
     "away_odds": 240,
     "game_id": "ebb4c46adec63fa370e60207b51e0400",
-    "generated_at": "2026-12-11T10:46:50.244475+00:00",
+    "generated_at": "2026-12-12T10:53:26.224288+00:00",
     "result": null
   },
   {
@@ -63194,7 +63190,7 @@
     "home_odds": -305,
     "away_odds": 245,
     "game_id": "af8900e946a6840c2f6e9b3af9282d8e",
-    "generated_at": "2026-12-11T10:46:50.360232+00:00",
+    "generated_at": "2026-12-12T10:53:26.317420+00:00",
     "result": null
   },
   {
@@ -63233,7 +63229,7 @@
     "home_odds": 130,
     "away_odds": -155,
     "game_id": "33c9688a56ae6199caaa2686d405f3c6",
-    "generated_at": "2026-12-11T10:46:50.420792+00:00",
+    "generated_at": "2026-12-12T10:53:26.364244+00:00",
     "result": null
   },
   {
@@ -63281,9 +63277,9 @@
     "commence_time": "2026-12-13T18:00:00Z",
     "book": "FanDuel",
     "recommendation": "Washington Commanders ML",
-    "our_probability": 0.5757,
-    "implied_probability": 0.4035,
-    "edge": 0.1722,
+    "our_probability": 0.5857,
+    "implied_probability": 0.4066,
+    "edge": 0.1791,
     "confidence": "low",
     "missing_factors": [
       "scoring_margin"
@@ -63294,7 +63290,7 @@
       "home_field": 0.04,
       "rest_bye": 0.008,
       "recent_form": 0.0,
-      "injuries": 0.0125,
+      "injuries": 0.0225,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -63303,10 +63299,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": 138,
-    "away_odds": -164,
+    "home_odds": 136,
+    "away_odds": -162,
     "game_id": "5dc9cb8fba610d682dc670ae4e7d59f3",
-    "generated_at": "2026-12-11T10:46:49.100835+00:00",
+    "generated_at": "2026-12-12T10:53:24.840962+00:00",
     "result": null
   },
   {
@@ -63315,9 +63311,9 @@
     "commence_time": "2026-12-20T18:00:00Z",
     "book": "DraftKings",
     "recommendation": "Carolina Panthers ML",
-    "our_probability": 0.55,
-    "implied_probability": 0.3726,
-    "edge": 0.1774,
+    "our_probability": 0.485,
+    "implied_probability": 0.3708,
+    "edge": 0.1142,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -63332,7 +63328,7 @@
       "home_field": 0.04,
       "rest_bye": 0.0,
       "recent_form": 0.0,
-      "injuries": 0.01,
+      "injuries": -0.055,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -63341,10 +63337,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": 158,
-    "away_odds": -188,
+    "home_odds": 159,
+    "away_odds": -190,
     "game_id": "000fc688beb4fc004ecdad115d9adb1c",
-    "generated_at": "2026-12-10T09:12:29.695135+00:00",
+    "generated_at": "2026-12-12T10:53:25.020478+00:00",
     "result": null
   },
   {
@@ -63354,8 +63350,8 @@
     "book": "DraftKings",
     "recommendation": "Illinois Fighting Illini ML",
     "our_probability": 0.43,
-    "implied_probability": 0.325,
-    "edge": 0.105,
+    "implied_probability": 0.3146,
+    "edge": 0.1154,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -63380,10 +63376,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": -238,
-    "away_odds": 195,
+    "home_odds": -250,
+    "away_odds": 205,
     "game_id": "81b0c9d71581164c4ad3a7649eb2eb90",
-    "generated_at": "2026-12-11T10:46:50.597145+00:00",
+    "generated_at": "2026-12-12T10:53:26.497260+00:00",
     "result": null
   },
   {
@@ -63617,7 +63613,7 @@
     "home_odds": 114,
     "away_odds": -135,
     "game_id": "f035cad2bdb8b19bf0938d18f4915676",
-    "generated_at": "2026-12-11T10:46:50.302334+00:00",
+    "generated_at": "2026-12-12T10:53:26.272975+00:00",
     "result": null
   },
   {
@@ -63627,8 +63623,8 @@
     "book": "FanDuel",
     "recommendation": "Tennessee Volunteers ML",
     "our_probability": 0.43,
-    "implied_probability": 0.2787,
-    "edge": 0.1513,
+    "implied_probability": 0.2856,
+    "edge": 0.1444,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -63653,10 +63649,124 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": -300,
-    "away_odds": 245,
+    "home_odds": -295,
+    "away_odds": 235,
     "game_id": "4dccf0f0b6da823c8123e0539eff1250",
-    "generated_at": "2026-12-11T10:46:50.888385+00:00",
+    "generated_at": "2026-12-12T10:53:26.781410+00:00",
+    "result": null
+  },
+  {
+    "sport": "CFB",
+    "game": "USC Trojans @ Ole Miss Rebels",
+    "commence_time": "2026-12-31T20:45:00Z",
+    "book": "DraftKings",
+    "recommendation": "Ole Miss Rebels ML",
+    "our_probability": 0.59,
+    "implied_probability": 0.4826,
+    "edge": 0.1074,
+    "confidence": "low",
+    "missing_factors": [
+      "home_standings",
+      "away_standings",
+      "ap_rankings",
+      "scoring_margin",
+      "recent_form",
+      "rest_data"
+    ],
+    "sme_reasoning": "Home field advantage (college: +7%); Away team travel penalty (2+ TZ crossing) \u2014 home benefits",
+    "factor_deltas": {
+      "conference_tier": 0.0,
+      "win_rate_diff": 0.0,
+      "ap_ranking": 0.0,
+      "home_field": 0.07,
+      "injuries": 0.0,
+      "scoring_margin": 0.0,
+      "recent_form": 0.0,
+      "rest_travel": 0.02,
+      "h2h": 0.0
+    },
+    "kalshi_probability": null,
+    "kalshi_match": false,
+    "kalshi_alignment": "no_match",
+    "home_odds": -102,
+    "away_odds": -118,
+    "game_id": "6fb5560b2b032d7240a494cbc5000df2",
+    "generated_at": "2026-12-12T10:53:26.733471+00:00",
+    "result": null
+  },
+  {
+    "sport": "CFB",
+    "game": "Memphis Tigers @ Louisiana Tech Bulldogs",
+    "commence_time": "2027-01-02T20:30:00Z",
+    "book": "FanDuel",
+    "recommendation": "Louisiana Tech Bulldogs ML",
+    "our_probability": 0.57,
+    "implied_probability": 0.4164,
+    "edge": 0.1536,
+    "confidence": "low",
+    "missing_factors": [
+      "home_standings",
+      "away_standings",
+      "ap_rankings",
+      "scoring_margin",
+      "recent_form",
+      "rest_data"
+    ],
+    "sme_reasoning": "Home field advantage (college: +7%)",
+    "factor_deltas": {
+      "conference_tier": 0.0,
+      "win_rate_diff": 0.0,
+      "ap_ranking": 0.0,
+      "home_field": 0.07,
+      "injuries": 0.0,
+      "scoring_margin": 0.0,
+      "recent_form": 0.0,
+      "rest_travel": 0.0,
+      "h2h": 0.0
+    },
+    "kalshi_probability": null,
+    "kalshi_match": false,
+    "kalshi_alignment": "no_match",
+    "home_odds": 130,
+    "away_odds": -156,
+    "game_id": "500a7e732e1d2743b1e412c987f7a7be",
+    "generated_at": "2026-12-12T10:53:26.915786+00:00",
+    "result": null
+  },
+  {
+    "sport": "NBA",
+    "game": "Denver Nuggets @ Utah Jazz",
+    "commence_time": "2026-12-13T02:40:00Z",
+    "book": "DraftKings",
+    "recommendation": "Utah Jazz ML",
+    "our_probability": 0.52,
+    "implied_probability": 0.3429,
+    "edge": 0.1771,
+    "confidence": "low",
+    "missing_factors": [
+      "home_standings",
+      "away_standings",
+      "rest_data",
+      "recent_form",
+      "scoring_stats"
+    ],
+    "sme_reasoning": "Home court advantage applied",
+    "factor_deltas": {
+      "win_rate_diff": 0.0,
+      "home_court": 0.03,
+      "rest": 0.0,
+      "recent_form": 0.0,
+      "injuries": -0.01,
+      "net_rating": 0.0,
+      "h2h": 0.0
+    },
+    "kalshi_probability": null,
+    "kalshi_match": false,
+    "kalshi_alignment": "no_match",
+    "home_odds": 180,
+    "away_odds": -217,
+    "game_id": "35922eac8c75252400466bad9209f15b",
+    "generated_at": "2026-12-12T10:53:27.622556+00:00",
     "result": null
   }
 ]
