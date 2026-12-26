@@ -21617,7 +21617,7 @@
     "home_odds": 171,
     "away_odds": -204,
     "game_id": "bfe51fa0034c9d22a69ffd80e2d717f5",
-    "generated_at": "2026-12-25T01:05:42.581745+00:00",
+    "generated_at": "2026-12-26T00:56:09.232137+00:00",
     "result": null
   },
   {
@@ -21626,9 +21626,9 @@
     "commence_time": "2027-01-03T18:00:00Z",
     "book": "DraftKings",
     "recommendation": "Tennessee Titans ML",
-    "our_probability": 0.635,
-    "implied_probability": 0.4466,
-    "edge": 0.1884,
+    "our_probability": 0.6225,
+    "implied_probability": 0.4428,
+    "edge": 0.1797,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -21643,7 +21643,7 @@
       "home_field": 0.04,
       "rest_bye": 0.0,
       "recent_form": 0.0,
-      "injuries": 0.095,
+      "injuries": 0.0825,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -21652,10 +21652,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": 115,
-    "away_odds": -136,
+    "home_odds": 117,
+    "away_odds": -138,
     "game_id": "d0ffa5ed13cbd7610f9176041464404a",
-    "generated_at": "2026-12-25T01:05:42.646032+00:00",
+    "generated_at": "2026-12-26T00:56:09.266402+00:00",
     "result": null
   },
   {
@@ -62591,8 +62591,8 @@
     "book": "FanDuel",
     "recommendation": "Louisville Cardinals ML",
     "our_probability": 0.5,
-    "implied_probability": 0.2735,
-    "edge": 0.2265,
+    "implied_probability": 0.2946,
+    "edge": 0.2054,
     "confidence": "low",
     "missing_factors": [
       "ap_rankings",
@@ -62615,10 +62615,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": -315,
-    "away_odds": 250,
+    "home_odds": -280,
+    "away_odds": 225,
     "game_id": "bf2ce709283431569460ec0071bc947b",
-    "generated_at": "2026-12-25T01:05:56.789954+00:00",
+    "generated_at": "2026-12-26T00:56:28.162540+00:00",
     "result": null
   },
   {
@@ -63348,7 +63348,7 @@
     "home_odds": 146,
     "away_odds": -176,
     "game_id": "5baeead62b33b3045724e68cfa228992",
-    "generated_at": "2026-12-25T01:05:56.852279+00:00",
+    "generated_at": "2026-12-26T00:56:28.199528+00:00",
     "result": null
   },
   {
@@ -64294,8 +64294,8 @@
     "book": "DraftKings",
     "recommendation": "Louisiana Tech Bulldogs ML",
     "our_probability": 0.5103,
-    "implied_probability": 0.2905,
-    "edge": 0.2198,
+    "implied_probability": 0.2665,
+    "edge": 0.2438,
     "confidence": "low",
     "missing_factors": [
       "ap_rankings",
@@ -64318,10 +64318,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": 230,
-    "away_odds": -285,
+    "home_odds": 260,
+    "away_odds": -325,
     "game_id": "500a7e732e1d2743b1e412c987f7a7be",
-    "generated_at": "2026-12-17T01:43:48.543192+00:00",
+    "generated_at": "2026-12-26T00:56:28.236726+00:00",
     "result": null
   },
   {
@@ -64648,7 +64648,7 @@
     "home_odds": -166,
     "away_odds": 140,
     "game_id": "6c1917fc0261e4f15e82c480e4eccedc",
-    "generated_at": "2026-12-25T01:05:56.728080+00:00",
+    "generated_at": "2026-12-26T00:56:28.124601+00:00",
     "result": null
   },
   {
@@ -64883,9 +64883,9 @@
     "commence_time": "2026-12-27T18:00:00Z",
     "book": "FanDuel",
     "recommendation": "Miami Dolphins ML",
-    "our_probability": 0.4629,
+    "our_probability": 0.4954,
     "implied_probability": 0.3387,
-    "edge": 0.1242,
+    "edge": 0.1567,
     "confidence": "low",
     "missing_factors": [
       "scoring_margin"
@@ -64896,7 +64896,7 @@
       "home_field": 0.04,
       "rest_bye": -0.016,
       "recent_form": -0.03,
-      "injuries": -0.0025,
+      "injuries": 0.03,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -64908,7 +64908,7 @@
     "home_odds": 184,
     "away_odds": -220,
     "game_id": "fe2eb511d4c2da3a8e88b85b4f4e9f7e",
-    "generated_at": "2026-12-25T01:05:42.125454+00:00",
+    "generated_at": "2026-12-26T00:56:09.024245+00:00",
     "result": null
   },
   {
@@ -64989,9 +64989,9 @@
     "commence_time": "2026-12-29T01:15:00Z",
     "book": "FanDuel",
     "recommendation": "New York Giants ML",
-    "our_probability": 0.4174,
+    "our_probability": 0.4074,
     "implied_probability": 0.2956,
-    "edge": 0.1218,
+    "edge": 0.1118,
     "confidence": "low",
     "missing_factors": [
       "scoring_margin"
@@ -65002,7 +65002,7 @@
       "home_field": 0.04,
       "rest_bye": -0.008,
       "recent_form": 0.03,
-      "injuries": -0.0475,
+      "injuries": -0.0375,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -65014,7 +65014,7 @@
     "home_odds": -275,
     "away_odds": 225,
     "game_id": "ca92c191ebf7361ea56f9bbc09a5f51b",
-    "generated_at": "2026-12-25T01:05:42.256014+00:00",
+    "generated_at": "2026-12-26T00:56:09.059865+00:00",
     "result": null
   },
   {
@@ -65431,7 +65431,7 @@
     "home_odds": -280,
     "away_odds": 225,
     "game_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
-    "generated_at": "2026-12-25T01:05:56.978539+00:00",
+    "generated_at": "2026-12-26T00:56:28.275219+00:00",
     "result": null
   },
   {
@@ -66075,7 +66075,7 @@
     "home_odds": -260,
     "away_odds": 210,
     "game_id": "7ceb6c8ea561e231bbe6ea39b5259f7d",
-    "generated_at": "2026-12-25T01:05:57.041477+00:00",
+    "generated_at": "2026-12-26T00:56:28.314224+00:00",
     "result": null
   },
   {
@@ -66114,7 +66114,7 @@
     "home_odds": 220,
     "away_odds": -270,
     "game_id": "a9323f3671761db3d8268f78f341cfd1",
-    "generated_at": "2026-12-25T01:05:57.105587+00:00",
+    "generated_at": "2026-12-26T00:56:28.353068+00:00",
     "result": null
   },
   {
@@ -66191,90 +66191,14 @@
     "commence_time": "2026-12-27T18:00:00Z",
     "book": "FanDuel",
     "recommendation": "Arizona Cardinals ML",
-    "our_probability": 0.515,
-    "implied_probability": 0.2864,
-    "edge": 0.2286,
+    "our_probability": 0.4775,
+    "implied_probability": 0.2759,
+    "edge": 0.2016,
     "confidence": "low",
     "missing_factors": [
       "scoring_margin"
     ],
     "sme_reasoning": "HOME QB OUT \u2014 significant drag applied",
-    "factor_deltas": {
-      "win_rate_diff": 0.0,
-      "home_field": 0.04,
-      "rest_bye": 0.0,
-      "recent_form": 0.0,
-      "injuries": -0.055,
-      "scoring_margin": 0.0,
-      "weather": 0.0,
-      "divisional": 0.0,
-      "h2h": 0.0
-    },
-    "kalshi_probability": null,
-    "kalshi_match": false,
-    "kalshi_alignment": "no_match",
-    "home_odds": -290,
-    "away_odds": 235,
-    "game_id": "8fd00347b6d77ce384d83cba814430d7",
-    "generated_at": "2026-12-25T01:05:42.000008+00:00",
-    "result": null
-  },
-  {
-    "sport": "NFL",
-    "game": "Baltimore Ravens @ Cincinnati Bengals",
-    "commence_time": "2027-01-01T01:15:00Z",
-    "book": "DraftKings",
-    "recommendation": "Baltimore Ravens ML",
-    "our_probability": 0.46,
-    "implied_probability": 0.2648,
-    "edge": 0.1952,
-    "confidence": "low",
-    "missing_factors": [
-      "home_standings",
-      "away_standings",
-      "rest_data",
-      "recent_form",
-      "scoring_margin"
-    ],
-    "sme_reasoning": "Divisional game \u2014 spread compressed",
-    "factor_deltas": {
-      "win_rate_diff": 0.0,
-      "home_field": 0.04,
-      "rest_bye": 0.0,
-      "recent_form": 0.0,
-      "injuries": 0.02,
-      "scoring_margin": 0.0,
-      "weather": 0.0,
-      "divisional": -0.02,
-      "h2h": 0.0
-    },
-    "kalshi_probability": null,
-    "kalshi_match": false,
-    "kalshi_alignment": "no_match",
-    "home_odds": -325,
-    "away_odds": 263,
-    "game_id": "be268ce293cf4fad1c0c867a3ca4c257",
-    "generated_at": "2026-12-25T01:05:42.320219+00:00",
-    "result": null
-  },
-  {
-    "sport": "NFL",
-    "game": "Seattle Seahawks @ Carolina Panthers",
-    "commence_time": "2027-01-03T18:00:00Z",
-    "book": "FanDuel",
-    "recommendation": "Carolina Panthers ML",
-    "our_probability": 0.5225,
-    "implied_probability": 0.3665,
-    "edge": 0.156,
-    "confidence": "low",
-    "missing_factors": [
-      "home_standings",
-      "away_standings",
-      "rest_data",
-      "recent_form",
-      "scoring_margin"
-    ],
-    "sme_reasoning": "Teams evenly matched across modeled factors",
     "factor_deltas": {
       "win_rate_diff": 0.0,
       "home_field": 0.04,
@@ -66289,21 +66213,59 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": 162,
-    "away_odds": -194,
-    "game_id": "b009f04b4f61b264a5163157c3439dc1",
-    "generated_at": "2026-12-24T01:10:48.741693+00:00",
+    "home_odds": -300,
+    "away_odds": 250,
+    "game_id": "8fd00347b6d77ce384d83cba814430d7",
+    "generated_at": "2026-12-26T00:56:08.952373+00:00",
     "result": null
   },
   {
     "sport": "NFL",
-    "game": "Indianapolis Colts @ Cleveland Browns",
+    "game": "Baltimore Ravens @ Cincinnati Bengals",
+    "commence_time": "2027-01-01T01:15:00Z",
+    "book": "DraftKings",
+    "recommendation": "Baltimore Ravens ML",
+    "our_probability": 0.4725,
+    "implied_probability": 0.2627,
+    "edge": 0.2098,
+    "confidence": "low",
+    "missing_factors": [
+      "home_standings",
+      "away_standings",
+      "rest_data",
+      "recent_form",
+      "scoring_margin"
+    ],
+    "sme_reasoning": "Divisional game \u2014 spread compressed",
+    "factor_deltas": {
+      "win_rate_diff": 0.0,
+      "home_field": 0.04,
+      "rest_bye": 0.0,
+      "recent_form": 0.0,
+      "injuries": 0.0075,
+      "scoring_margin": 0.0,
+      "weather": 0.0,
+      "divisional": -0.02,
+      "h2h": 0.0
+    },
+    "kalshi_probability": null,
+    "kalshi_match": false,
+    "kalshi_alignment": "no_match",
+    "home_odds": -329,
+    "away_odds": 266,
+    "game_id": "be268ce293cf4fad1c0c867a3ca4c257",
+    "generated_at": "2026-12-26T00:56:09.095130+00:00",
+    "result": null
+  },
+  {
+    "sport": "NFL",
+    "game": "Seattle Seahawks @ Carolina Panthers",
     "commence_time": "2027-01-03T18:00:00Z",
     "book": "FanDuel",
-    "recommendation": "Indianapolis Colts ML",
-    "our_probability": 0.555,
-    "implied_probability": 0.2998,
-    "edge": 0.2552,
+    "recommendation": "Carolina Panthers ML",
+    "our_probability": 0.64,
+    "implied_probability": 0.3665,
+    "edge": 0.2735,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -66318,7 +66280,45 @@
       "home_field": 0.04,
       "rest_bye": 0.0,
       "recent_form": 0.0,
-      "injuries": -0.095,
+      "injuries": 0.1,
+      "scoring_margin": 0.0,
+      "weather": 0.0,
+      "divisional": 0.0,
+      "h2h": 0.0
+    },
+    "kalshi_probability": null,
+    "kalshi_match": false,
+    "kalshi_alignment": "no_match",
+    "home_odds": 162,
+    "away_odds": -194,
+    "game_id": "b009f04b4f61b264a5163157c3439dc1",
+    "generated_at": "2026-12-26T00:56:09.130043+00:00",
+    "result": null
+  },
+  {
+    "sport": "NFL",
+    "game": "Indianapolis Colts @ Cleveland Browns",
+    "commence_time": "2027-01-03T18:00:00Z",
+    "book": "FanDuel",
+    "recommendation": "Indianapolis Colts ML",
+    "our_probability": 0.4925,
+    "implied_probability": 0.2998,
+    "edge": 0.1927,
+    "confidence": "low",
+    "missing_factors": [
+      "home_standings",
+      "away_standings",
+      "rest_data",
+      "recent_form",
+      "scoring_margin"
+    ],
+    "sme_reasoning": "Teams evenly matched across modeled factors",
+    "factor_deltas": {
+      "win_rate_diff": 0.0,
+      "home_field": 0.04,
+      "rest_bye": 0.0,
+      "recent_form": 0.0,
+      "injuries": -0.0325,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -66330,7 +66330,7 @@
     "home_odds": -270,
     "away_odds": 220,
     "game_id": "f2e03f9b857485bb13211ee0f5eb5935",
-    "generated_at": "2026-12-25T01:05:42.450672+00:00",
+    "generated_at": "2026-12-26T00:56:09.164095+00:00",
     "result": null
   },
   {
@@ -66339,9 +66339,9 @@
     "commence_time": "2027-01-03T18:00:00Z",
     "book": "FanDuel",
     "recommendation": "Tampa Bay Buccaneers ML",
-    "our_probability": 0.5275,
+    "our_probability": 0.64,
     "implied_probability": 0.3435,
-    "edge": 0.184,
+    "edge": 0.2965,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -66356,7 +66356,7 @@
       "home_field": 0.04,
       "rest_bye": 0.0,
       "recent_form": 0.0,
-      "injuries": -0.0125,
+      "injuries": 0.1,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -66368,7 +66368,7 @@
     "home_odds": 180,
     "away_odds": -215,
     "game_id": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
-    "generated_at": "2026-12-25T01:05:42.515130+00:00",
+    "generated_at": "2026-12-26T00:56:09.197778+00:00",
     "result": null
   },
   {
@@ -66729,8 +66729,8 @@
     "book": "FanDuel",
     "recommendation": "Illinois Fighting Illini ML",
     "our_probability": 0.5,
-    "implied_probability": 0.3042,
-    "edge": 0.1958,
+    "implied_probability": 0.2988,
+    "edge": 0.2012,
     "confidence": "low",
     "missing_factors": [
       "ap_rankings",
@@ -66753,10 +66753,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": -265,
-    "away_odds": 215,
+    "home_odds": -275,
+    "away_odds": 220,
     "game_id": "81b0c9d71581164c4ad3a7649eb2eb90",
-    "generated_at": "2026-12-25T01:05:56.665460+00:00",
+    "generated_at": "2026-12-26T00:56:28.044862+00:00",
     "result": null
   },
   {
@@ -66901,9 +66901,9 @@
     "commence_time": "2026-12-27T18:00:00Z",
     "book": "DraftKings",
     "recommendation": "Cleveland Browns ML",
-    "our_probability": 0.5725,
-    "implied_probability": 0.4088,
-    "edge": 0.1637,
+    "our_probability": 0.615,
+    "implied_probability": 0.4066,
+    "edge": 0.2084,
     "confidence": "low",
     "missing_factors": [
       "scoring_margin"
@@ -66914,7 +66914,7 @@
       "home_field": 0.04,
       "rest_bye": 0.0,
       "recent_form": -0.05,
-      "injuries": 0.0175,
+      "injuries": -0.025,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.02,
@@ -66923,10 +66923,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": -160,
-    "away_odds": 135,
+    "home_odds": -162,
+    "away_odds": 136,
     "game_id": "0f23afce92c2f0af28973c0a7533763e",
-    "generated_at": "2026-12-25T01:05:42.061504+00:00",
+    "generated_at": "2026-12-26T00:56:08.987973+00:00",
     "result": null
   },
   {
@@ -66964,6 +66964,43 @@
     "away_odds": -144,
     "game_id": "6fd97de30fbff4a569670f4fd117c34f",
     "generated_at": "2026-12-25T01:05:56.602776+00:00",
+    "result": null
+  },
+  {
+    "sport": "CFB",
+    "game": "Minnesota Golden Gophers @ UCF Knights",
+    "commence_time": "2026-12-27T00:30:00Z",
+    "book": "FanDuel",
+    "recommendation": "Minnesota Golden Gophers ML",
+    "our_probability": 0.5,
+    "implied_probability": 0.3893,
+    "edge": 0.1107,
+    "confidence": "low",
+    "missing_factors": [
+      "ap_rankings",
+      "scoring_margin",
+      "recent_form",
+      "rest_data"
+    ],
+    "sme_reasoning": "Teams evenly matched across modeled factors",
+    "factor_deltas": {
+      "conference_tier": 0.0,
+      "win_rate_diff": 0.0,
+      "ap_ranking": 0.0,
+      "home_field": 0.0,
+      "injuries": 0.0,
+      "scoring_margin": 0.0,
+      "recent_form": 0.0,
+      "rest_travel": 0.0,
+      "h2h": 0.0
+    },
+    "kalshi_probability": null,
+    "kalshi_match": false,
+    "kalshi_alignment": "no_match",
+    "home_odds": -176,
+    "away_odds": 146,
+    "game_id": "91cd365f6b05c2b79cfade8a41549b89",
+    "generated_at": "2026-12-26T00:56:28.083114+00:00",
     "result": null
   }
 ]
