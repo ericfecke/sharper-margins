@@ -21869,27 +21869,23 @@
   {
     "sport": "NFL",
     "game": "Indianapolis Colts @ Cleveland Browns",
-    "commence_time": "2027-01-03T18:00:00Z",
+    "commence_time": "2027-01-03T18:01:00Z",
     "book": "DraftKings",
-    "recommendation": "Cleveland Browns ML",
-    "our_probability": 0.55,
-    "implied_probability": 0.4486,
-    "edge": 0.1014,
+    "recommendation": "Indianapolis Colts ML",
+    "our_probability": 0.418,
+    "implied_probability": 0.2762,
+    "edge": 0.1418,
     "confidence": "low",
     "missing_factors": [
-      "home_standings",
-      "away_standings",
-      "rest_data",
-      "recent_form",
       "scoring_margin"
     ],
-    "sme_reasoning": "Teams evenly matched across modeled factors",
+    "sme_reasoning": "Win rate edge: home (53.33% vs 26.67%)",
     "factor_deltas": {
-      "win_rate_diff": 0.0,
+      "win_rate_diff": 0.1,
       "home_field": 0.04,
-      "rest_bye": 0.0,
-      "recent_form": 0.0,
-      "injuries": 0.01,
+      "rest_bye": -0.008,
+      "recent_form": 0.03,
+      "injuries": -0.08,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -21898,10 +21894,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": 114,
-    "away_odds": -135,
+    "home_odds": -305,
+    "away_odds": 248,
     "game_id": "f2e03f9b857485bb13211ee0f5eb5935",
-    "generated_at": "2026-09-08T23:12:39.266416+00:00",
+    "generated_at": "2027-01-01T01:47:58.097289+00:00",
     "result": null
   },
   {
@@ -62127,7 +62123,7 @@
     "home_odds": 145,
     "away_odds": -175,
     "game_id": "5baeead62b33b3045724e68cfa228992",
-    "generated_at": "2026-12-31T01:30:20.663764+00:00",
+    "generated_at": "2027-01-01T01:48:04.786377+00:00",
     "result": null
   },
   {
@@ -62717,7 +62713,7 @@
     "home_odds": -278,
     "away_odds": 225,
     "game_id": "6e7f804bac7b9e6f87abf27f6a6c065f",
-    "generated_at": "2026-12-31T01:30:20.729451+00:00",
+    "generated_at": "2027-01-01T01:48:04.826333+00:00",
     "result": null
   },
   {
@@ -66059,7 +66055,7 @@
     "home_odds": -260,
     "away_odds": 210,
     "game_id": "7ceb6c8ea561e231bbe6ea39b5259f7d",
-    "generated_at": "2026-12-31T01:30:20.793186+00:00",
+    "generated_at": "2027-01-01T01:48:04.863954+00:00",
     "result": null
   },
   {
@@ -66069,8 +66065,8 @@
     "book": "DraftKings",
     "recommendation": "Utah Utes ML",
     "our_probability": 0.57,
-    "implied_probability": 0.2998,
-    "edge": 0.2702,
+    "implied_probability": 0.325,
+    "edge": 0.245,
     "confidence": "low",
     "missing_factors": [
       "home_standings",
@@ -66095,10 +66091,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": 220,
-    "away_odds": -270,
+    "home_odds": 195,
+    "away_odds": -238,
     "game_id": "a9323f3671761db3d8268f78f341cfd1",
-    "generated_at": "2026-12-29T03:29:03.829081+00:00",
+    "generated_at": "2027-01-01T01:48:04.901655+00:00",
     "result": null
   },
   {
@@ -66247,9 +66243,9 @@
     "commence_time": "2027-01-03T18:01:00Z",
     "book": "FanDuel",
     "recommendation": "Carolina Panthers ML",
-    "our_probability": 0.5453,
-    "implied_probability": 0.3699,
-    "edge": 0.1754,
+    "our_probability": 0.5278,
+    "implied_probability": 0.3518,
+    "edge": 0.176,
     "confidence": "low",
     "missing_factors": [
       "scoring_margin"
@@ -66260,7 +66256,7 @@
       "home_field": 0.04,
       "rest_bye": -0.008,
       "recent_form": 0.0,
-      "injuries": 0.04,
+      "injuries": 0.0225,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -66269,10 +66265,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": 160,
-    "away_odds": -190,
+    "home_odds": 172,
+    "away_odds": -210,
     "game_id": "b009f04b4f61b264a5163157c3439dc1",
-    "generated_at": "2026-12-31T01:30:15.276688+00:00",
+    "generated_at": "2027-01-01T01:47:58.058175+00:00",
     "result": null
   },
   {
@@ -66315,9 +66311,9 @@
     "commence_time": "2027-01-03T18:01:00Z",
     "book": "FanDuel",
     "recommendation": "Tampa Bay Buccaneers ML",
-    "our_probability": 0.5162,
-    "implied_probability": 0.3536,
-    "edge": 0.1626,
+    "our_probability": 0.5087,
+    "implied_probability": 0.3614,
+    "edge": 0.1473,
     "confidence": "low",
     "missing_factors": [
       "scoring_margin"
@@ -66328,7 +66324,7 @@
       "home_field": 0.04,
       "rest_bye": -0.008,
       "recent_form": 0.03,
-      "injuries": 0.0075,
+      "injuries": 0.0,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -66337,10 +66333,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": 172,
-    "away_odds": -205,
+    "home_odds": 166,
+    "away_odds": -198,
     "game_id": "419106b9bcc9f7ef39cfc2d1ee9a3f87",
-    "generated_at": "2026-12-31T01:30:15.556802+00:00",
+    "generated_at": "2027-01-01T01:47:58.135570+00:00",
     "result": null
   },
   {
@@ -66977,9 +66973,9 @@
     "commence_time": "2027-01-03T21:26:00Z",
     "book": "FanDuel",
     "recommendation": "Detroit Lions ML",
-    "our_probability": 0.4675,
-    "implied_probability": 0.3146,
-    "edge": 0.1529,
+    "our_probability": 0.4875,
+    "implied_probability": 0.2998,
+    "edge": 0.1877,
     "confidence": "low",
     "missing_factors": [
       "scoring_margin"
@@ -66990,7 +66986,7 @@
       "home_field": 0.04,
       "rest_bye": 0.02,
       "recent_form": 0.0,
-      "injuries": -0.0075,
+      "injuries": -0.0275,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": -0.02,
@@ -66999,10 +66995,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": -250,
-    "away_odds": 205,
+    "home_odds": -270,
+    "away_odds": 220,
     "game_id": "12089441cea51add4694cdde98b4a5b7",
-    "generated_at": "2026-12-31T01:30:15.742768+00:00",
+    "generated_at": "2027-01-01T01:47:58.210739+00:00",
     "result": null
   },
   {
@@ -67369,27 +67365,23 @@
   {
     "sport": "NFL",
     "game": "Minnesota Vikings @ New York Jets",
-    "commence_time": "2027-01-03T18:00:00Z",
+    "commence_time": "2027-01-03T18:01:00Z",
     "book": "FanDuel",
     "recommendation": "New York Jets ML",
-    "our_probability": 0.49,
-    "implied_probability": 0.3435,
-    "edge": 0.1465,
+    "our_probability": 0.4925,
+    "implied_probability": 0.3614,
+    "edge": 0.1311,
     "confidence": "low",
     "missing_factors": [
-      "home_standings",
-      "away_standings",
-      "rest_data",
-      "recent_form",
       "scoring_margin"
     ],
-    "sme_reasoning": "Teams evenly matched across modeled factors",
+    "sme_reasoning": "Win rate edge: away (40.00% vs 66.67%)",
     "factor_deltas": {
-      "win_rate_diff": 0.0,
+      "win_rate_diff": -0.1,
       "home_field": 0.04,
       "rest_bye": 0.0,
-      "recent_form": 0.0,
-      "injuries": -0.05,
+      "recent_form": 0.03,
+      "injuries": 0.0225,
       "scoring_margin": 0.0,
       "weather": 0.0,
       "divisional": 0.0,
@@ -67398,10 +67390,10 @@
     "kalshi_probability": null,
     "kalshi_match": false,
     "kalshi_alignment": "no_match",
-    "home_odds": 180,
-    "away_odds": -215,
+    "home_odds": 166,
+    "away_odds": -198,
     "game_id": "bfe51fa0034c9d22a69ffd80e2d717f5",
-    "generated_at": "2026-12-30T01:46:10.533696+00:00",
+    "generated_at": "2027-01-01T01:47:58.174034+00:00",
     "result": null
   },
   {
@@ -67786,6 +67778,42 @@
     "away_odds": -194,
     "game_id": "3a1916abebfd93832e2e4509c09135a8",
     "generated_at": "2026-12-30T01:46:30.680834+00:00",
+    "result": null
+  },
+  {
+    "sport": "NBA",
+    "game": "Boston Celtics @ Utah Jazz",
+    "commence_time": "2027-01-02T02:40:00Z",
+    "book": "DraftKings",
+    "recommendation": "Utah Jazz ML",
+    "our_probability": 0.475,
+    "implied_probability": 0.2886,
+    "edge": 0.1864,
+    "confidence": "low",
+    "missing_factors": [
+      "home_standings",
+      "away_standings",
+      "rest_data",
+      "recent_form",
+      "scoring_stats"
+    ],
+    "sme_reasoning": "Home court advantage applied; Injury drag: -0.055",
+    "factor_deltas": {
+      "win_rate_diff": 0.0,
+      "home_court": 0.03,
+      "rest": 0.0,
+      "recent_form": 0.0,
+      "injuries": -0.055,
+      "net_rating": 0.0,
+      "h2h": 0.0
+    },
+    "kalshi_probability": null,
+    "kalshi_match": false,
+    "kalshi_alignment": "no_match",
+    "home_odds": 233,
+    "away_odds": -285,
+    "game_id": "1ab2241c43e97bc22420e000a1521e9e",
+    "generated_at": "2027-01-01T01:48:06.927807+00:00",
     "result": null
   }
 ]
